@@ -1,8 +1,8 @@
 # Frontier Models
 
-Generated: 2026-11-28
+Generated: 2026-11-29
 Source: models.dev
-94 frontier models across 17 providers (scope: creators).
+93 frontier models across 17 providers (scope: creators).
 
 Costs are per 1M tokens. Context is the token limit (input → output).
 
@@ -79,7 +79,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
 | `minimax-cn/MiniMax-M3.1-Flash` | flash | 2026-10-19 | 1000K → 524K | $0.15 | $0.60 |
-| `minimax/MiniMax-M3.1-Flash` | flash | 2026-10-19 | 1000K → 524K | $0.15 | $0.60 |
+| `minimax-cn/MiniMax-M3` | base | 2026-06-01 | 1000K → 524K | $0.31 | $1.25 |
 | `minimax/MiniMax-M3` | base | 2026-06-01 | 1000K → 524K | $0.30 | $1.20 |
 
 ## mistral
@@ -97,7 +97,10 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 |---|---|---|---|---|---|
 | `moonshotai-cn/kimi-k3.1-pro` | pro | 2026-10-23 | 1049K → 1049K | $1.94 | $10.17 |
 | `moonshotai-cn/kimi-k3.1-pro-highspeed` | pro | 2026-10-23 | 1049K → 1049K | $3.89 | $20.33 |
+| `moonshotai/kimi-k3.1-pro` | pro | 2026-10-23 | 1049K → 1049K | $2.00 | $10.00 |
+| `moonshotai/kimi-k3.1-pro-highspeed` | pro | 2026-10-23 | 1049K → 1049K | $4.00 | $20.00 |
 | `moonshotai-cn/kimi-k3` | base | 2026-07-16 | 1049K → 1049K | $2.99 | $14.94 |
+| `moonshotai/kimi-k3` | base | 2026-07-16 | 1049K → 1049K | $3.00 | $15.00 |
 
 ## morph
 
@@ -106,12 +109,12 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | `morph/morph-kimik31` | base | 2026-10-23 | 1049K → 1049K | $2.50 | $14.00 |
 | `morph/morph-dsv41flash-1017` | base | 2026-10-17 | 1049K → 1049K | $0.12 | $0.80 |
 | `morph/morph-dsv41flash` | base | 2026-09-10 | 1049K → 1049K | $0.12 | $0.80 |
-| `morph/morph-glm53flash` | base | 2026-08-26 | 1049K → 1049K | $0.20 | $0.70 |
-| `morph/morph-glm53-744b` | base | 2026-08-14 | 1049K → 1049K | $1.19 | $6.00 |
+| `morph/morph-glm53flash` | base | 2026-08-26 | 1049K → 1049K | $0.18 | $0.60 |
+| `morph/morph-glm53-744b` | base | 2026-08-14 | 1049K → 1049K | $1.68 | $5.28 |
 | `morph/morph-dsv4flash` | base | 2026-07-31 | 1049K → 1049K | $0.14 | $0.40 |
 | `morph/morph-kimik3` | base | 2026-07-16 | 1049K → 1049K | $2.50 | $14.00 |
 | `morph/morph-kimik3-fast` | fast | 2026-07-16 | 1049K → 1049K | $6.00 | $22.50 |
-| `morph/morph-glm52-744b` | base | 2026-06-13 | 1049K → 1049K | $1.19 | $6.00 |
+| `morph/morph-glm52-744b` | base | 2026-06-13 | 1049K → 1049K | $1.68 | $5.28 |
 
 ## openai
 
@@ -175,12 +178,8 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
-| `zai/glm-5.3-flashx-legal` | base | 2026-11-02 | 1000K → 131K | $0.37 | $1.25 |
 | `zhipuai/glm-5.3-flashx-legal` | base | 2026-11-02 | 1000K → 131K | $0.30 | $1.05 |
-| `zai/glm-5.3-flashx` | base | 2026-09-18 | 1000K → 131K | $0.37 | $1.25 |
 | `zhipuai/glm-5.3-flashx` | base | 2026-09-18 | 1000K → 131K | $0.30 | $1.05 |
-| `zai/glm-5.3-flash` | flash | 2026-08-26 | 1000K → 131K | $0.15 | $0.50 |
 | `zhipuai/glm-5.3-flash` | flash | 2026-08-26 | 1000K → 131K | $0.12 | $0.42 |
 | `zhipuai/glm-5.3` | base | 2026-08-14 | 1000K → 131K | $1.20 | $4.18 |
-| `zai/glm-5v-turbo` | lite | 2026-04-01 | 200K → 131K | $1.20 | $4.00 |
 | `zhipuai/glm-5v-turbo` | lite | 2026-04-01 | 200K → 131K | $0.75 | $3.29 |
