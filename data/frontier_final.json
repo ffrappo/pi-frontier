@@ -9,7 +9,7 @@
     "release_date": "2026-07-31",
     "last_updated": "2026-07-31",
     "max_input_tokens": 1000000,
-    "max_output_tokens": 384000,
+    "max_output_tokens": 393216,
     "input_cost": 4.4e-7,
     "output_cost": 0.00000132,
     "reasoning": true,
@@ -30,11 +30,11 @@
     "provider": "alibaba",
     "providerClass": "creator",
     "family": "glm",
-    "model_key": "alibaba/glm-5.2",
-    "version": "5.2 / 2026-06-13",
+    "model_key": "alibaba/GLM-5.3",
+    "version": "5.3 / 2026-08-14",
     "tier": "base",
-    "release_date": "2026-06-13",
-    "last_updated": "2026-06-13",
+    "release_date": "2026-08-14",
+    "last_updated": "2026-08-14",
     "max_input_tokens": 1000000,
     "max_output_tokens": 131072,
     "input_cost": 0.0000014,
@@ -749,8 +749,8 @@
     "last_updated": "2026-10-13",
     "max_input_tokens": 1048576,
     "max_output_tokens": 32768,
-    "input_cost": 0.000002,
-    "output_cost": 0.00001,
+    "input_cost": 0.000004,
+    "output_cost": 0.00002,
     "reasoning": true,
     "tool_call": true,
     "attachment": true,
@@ -780,8 +780,8 @@
     "last_updated": "2026-11-10",
     "max_input_tokens": 1048576,
     "max_output_tokens": 32768,
-    "input_cost": 0.000002,
-    "output_cost": 0.00001,
+    "input_cost": 0.000004,
+    "output_cost": 0.00002,
     "reasoning": true,
     "tool_call": true,
     "attachment": true,
@@ -1065,33 +1065,6 @@
     "knowledge": null
   },
   {
-    "provider": "inception",
-    "providerClass": "creator",
-    "family": "mercury-edit",
-    "model_key": "inception/mercury-edit-2",
-    "version": "2 / 2026-03-30",
-    "tier": "base",
-    "release_date": "2026-03-30",
-    "last_updated": "2026-03-30",
-    "max_input_tokens": 32000,
-    "max_output_tokens": 8192,
-    "input_cost": 2.5e-7,
-    "output_cost": 7.5e-7,
-    "reasoning": false,
-    "tool_call": false,
-    "attachment": false,
-    "modalities": {
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "open_weights": false,
-    "knowledge": null
-  },
-  {
     "provider": "minimax",
     "providerClass": "creator",
     "family": "minimax-m",
@@ -1323,35 +1296,6 @@
   {
     "provider": "moonshotai",
     "providerClass": "creator",
-    "family": "kimi-k",
-    "model_key": "moonshotai/kimi-k3.1-pro",
-    "version": "3.1 / 2026-10-23",
-    "tier": "pro",
-    "release_date": "2026-10-23",
-    "last_updated": "2026-10-23",
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576,
-    "input_cost": 0.000002,
-    "output_cost": 0.00001,
-    "reasoning": true,
-    "tool_call": true,
-    "attachment": true,
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "open_weights": true,
-    "knowledge": null
-  },
-  {
-    "provider": "moonshotai",
-    "providerClass": "creator",
     "family": "kimi-k-highspeed",
     "model_key": "moonshotai-cn/kimi-k3.1-pro-highspeed",
     "version": "3.1 / 2026-10-23",
@@ -1381,35 +1325,6 @@
   {
     "provider": "moonshotai",
     "providerClass": "creator",
-    "family": "kimi-k-highspeed",
-    "model_key": "moonshotai/kimi-k3.1-pro-highspeed",
-    "version": "3.1 / 2026-10-23",
-    "tier": "pro",
-    "release_date": "2026-10-23",
-    "last_updated": "2026-10-23",
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576,
-    "input_cost": 0.000004,
-    "output_cost": 0.00002,
-    "reasoning": true,
-    "tool_call": true,
-    "attachment": true,
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "open_weights": true,
-    "knowledge": null
-  },
-  {
-    "provider": "moonshotai",
-    "providerClass": "creator",
     "family": "kimi-k3",
     "model_key": "moonshotai-cn/kimi-k3",
     "version": "2026-07-16",
@@ -1420,35 +1335,6 @@
     "max_output_tokens": 1048576,
     "input_cost": 0.0000029879,
     "output_cost": 0.0000149395,
-    "reasoning": true,
-    "tool_call": true,
-    "attachment": true,
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "open_weights": true,
-    "knowledge": null
-  },
-  {
-    "provider": "moonshotai",
-    "providerClass": "creator",
-    "family": "kimi-k3",
-    "model_key": "moonshotai/kimi-k3",
-    "version": "2026-07-16",
-    "tier": "base",
-    "release_date": "2026-07-16",
-    "last_updated": "2026-07-16",
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576,
-    "input_cost": 0.000003,
-    "output_cost": 0.000015,
     "reasoning": true,
     "tool_call": true,
     "attachment": true,
@@ -1726,8 +1612,8 @@
     "last_updated": "2026-07-09",
     "max_input_tokens": 1050000,
     "max_output_tokens": 128000,
-    "input_cost": 0.000004,
-    "output_cost": 0.00002,
+    "input_cost": 0.000005,
+    "output_cost": 0.00003,
     "reasoning": true,
     "tool_call": true,
     "attachment": true,
@@ -1830,63 +1716,6 @@
     },
     "open_weights": false,
     "knowledge": "2026-05-18"
-  },
-  {
-    "provider": "openai",
-    "providerClass": "creator",
-    "family": "gpt-daybreak-blue",
-    "model_key": "openai/gpt-daybreak-blue-latest",
-    "version": "2026-08-07",
-    "tier": "base",
-    "release_date": "2026-08-07",
-    "last_updated": "2026-08-07",
-    "max_input_tokens": 1050000,
-    "max_output_tokens": 128000,
-    "input_cost": 0.000004,
-    "output_cost": 0.00002,
-    "reasoning": true,
-    "tool_call": true,
-    "attachment": true,
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "open_weights": false,
-    "knowledge": "2026-02-16"
-  },
-  {
-    "provider": "openai",
-    "providerClass": "creator",
-    "family": "gpt-daybreak-red",
-    "model_key": "openai/gpt-daybreak-red-latest",
-    "version": "2026-08-07",
-    "tier": "base",
-    "release_date": "2026-08-07",
-    "last_updated": "2026-08-07",
-    "max_input_tokens": 400000,
-    "max_output_tokens": 128000,
-    "input_cost": 0.0000125,
-    "output_cost": 0.000075,
-    "reasoning": true,
-    "tool_call": true,
-    "attachment": true,
-    "modalities": {
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "open_weights": false,
-    "knowledge": "2026-02-16"
   },
   {
     "provider": "openai",
@@ -2147,15 +1976,15 @@
     "provider": "stepfun",
     "providerClass": "creator",
     "family": "step",
-    "model_key": "stepfun/step-5-preview",
-    "version": "5 / 2026-09-16",
+    "model_key": "stepfun/step-5",
+    "version": "5 / 2026-12-01",
     "tier": "base",
-    "release_date": "2026-09-16",
-    "last_updated": "2026-09-20",
+    "release_date": "2026-12-01",
+    "last_updated": "2026-12-01",
     "max_input_tokens": 1000000,
     "max_output_tokens": 65536,
-    "input_cost": 0.00000104613,
-    "output_cost": 0.00000298895,
+    "input_cost": 0.00000105043,
+    "output_cost": 0.00000300124,
     "reasoning": true,
     "tool_call": true,
     "attachment": true,
@@ -2169,7 +1998,7 @@
         "text"
       ]
     },
-    "open_weights": true,
+    "open_weights": false,
     "knowledge": null
   },
   {

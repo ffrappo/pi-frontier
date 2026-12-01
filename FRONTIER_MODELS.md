@@ -1,8 +1,8 @@
 # Frontier Models
 
-Generated: 2026-11-30
+Generated: 2026-12-01
 Source: models.dev
-97 frontier models across 17 providers (scope: creators).
+91 frontier models across 17 providers (scope: creators).
 
 Costs are per 1M tokens. Context is the token limit (input → output).
 
@@ -18,12 +18,12 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | `alibaba/macaron-v1.1-venti-pro` | pro | 2026-09-22 | 1049K → 131K | $2.00 | $10.00 |
 | `alibaba/qwen3.8-omni-flash` | flash | 2026-09-17 | 1000K → 131K | $0.15 | $0.47 |
 | `alibaba/qwen3.8-flash` | flash | 2026-08-26 | 1000K → 131K | $0.15 | $0.47 |
+| `alibaba/GLM-5.3` | base | 2026-08-14 | 1000K → 131K | $1.40 | $4.40 |
 | `alibaba/glm-5.3-prime` | base | 2026-08-14 | 1000K → 131K | $2.80 | $8.80 |
 | `alibaba/qwen3.8-max` | base | 2026-08-03 | 1000K → 131K | $2.00 | $6.00 |
-| `alibaba/deepseek-v4-flash-0731` | flash | 2026-07-31 | 1000K → 384K | $0.44 | $1.32 |
+| `alibaba/deepseek-v4-flash-0731` | flash | 2026-07-31 | 1000K → 393K | $0.44 | $1.32 |
 | `alibaba/macaron-v1-tall` | base | 2026-07-21 | 262K → 66K | $0.45 | $2.60 |
 | `alibaba/kimi-k3` | base | 2026-07-16 | 1049K → 1049K | $3.00 | $15.00 |
-| `alibaba/glm-5.2` | base | 2026-06-13 | 1000K → 131K | $1.40 | $4.40 |
 | `alibaba/qwen3.6-27b` | base | 2026-04-22 | 262K → 66K | $0.60 | $3.60 |
 
 ## anthropic
@@ -56,8 +56,8 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 |---|---|---|---|---|---|
 | `google/gemini-4-neon` | base | 2026-11-18 | 1049K → 66K | $3.00 | $15.00 |
 | `google/gemini-4-hydrogen` | base | 2026-11-12 | 1049K → 66K | $1.50 | $7.50 |
-| `google/gemini-4-carbon` | base | 2026-11-10 | 1049K → 33K | $2.00 | $10.00 |
-| `google/gemini-4-argon` | base | 2026-10-13 | 1049K → 33K | $2.00 | $10.00 |
+| `google/gemini-4-carbon` | base | 2026-11-10 | 1049K → 33K | $4.00 | $20.00 |
+| `google/gemini-4-argon` | base | 2026-10-13 | 1049K → 33K | $4.00 | $20.00 |
 | `google/gemini-3.8-flash` | flash | 2026-09-02 | 1049K → 66K | $0.75 | $3.75 |
 | `google/gemini-3.1-flash-lite-image` | flash | 2026-06-30 | 66K → 4K | $0.25 | $1.50 |
 | `google/gemini-3.5-live-translate-preview` | base | 2026-06-09 | 16K → 16K | $3.50 | $21.00 |
@@ -72,7 +72,6 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
 | `inception/mercury-3` | base | 2026-10-16 | 1000K → 131K | $0.10 | $0.35 |
-| `inception/mercury-edit-2` | base | 2026-03-30 | 32K → 8K | $0.25 | $0.75 |
 
 ## minimax
 
@@ -97,10 +96,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 |---|---|---|---|---|---|
 | `moonshotai-cn/kimi-k3.1-pro` | pro | 2026-10-23 | 1049K → 1049K | $1.94 | $10.17 |
 | `moonshotai-cn/kimi-k3.1-pro-highspeed` | pro | 2026-10-23 | 1049K → 1049K | $3.89 | $20.33 |
-| `moonshotai/kimi-k3.1-pro` | pro | 2026-10-23 | 1049K → 1049K | $2.00 | $10.00 |
-| `moonshotai/kimi-k3.1-pro-highspeed` | pro | 2026-10-23 | 1049K → 1049K | $4.00 | $20.00 |
 | `moonshotai-cn/kimi-k3` | base | 2026-07-16 | 1049K → 1049K | $2.99 | $14.94 |
-| `moonshotai/kimi-k3` | base | 2026-07-16 | 1049K → 1049K | $3.00 | $15.00 |
 
 ## morph
 
@@ -126,9 +122,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | `openai/gpt-6.2-sol` | base | 2026-11-17 | 1050K → 128K | $2.00 | $10.00 |
 | `openai/gpt-6.1-terra` | base | 2026-10-26 | 1050K → 128K | $1.00 | $5.00 |
 | `openai/gpt-6-luna` | base | 2026-09-22 | 1050K → 128K | $0.10 | $0.50 |
-| `openai/gpt-daybreak-blue-latest` | base | 2026-08-07 | 1050K → 128K | $4.00 | $20.00 |
-| `openai/gpt-daybreak-red-latest` | base | 2026-08-07 | 400K → 128K | $12.50 | $75.00 |
-| `openai/gpt-5.6` | base | 2026-07-09 | 1050K → 128K | $4.00 | $20.00 |
+| `openai/gpt-5.6` | base | 2026-07-09 | 1050K → 128K | $5.00 | $30.00 |
 | `openai/gpt-5.5-pro` | pro | 2026-04-23 | 1050K → 128K | $30.00 | $180.00 |
 
 ## sarvam
@@ -145,7 +139,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
-| `stepfun/step-5-preview` | base | 2026-09-16 | 1000K → 66K | $1.05 | $2.99 |
+| `stepfun/step-5` | base | 2026-12-01 | 1000K → 66K | $1.05 | $3.00 |
 | `stepfun/step-3.7-flash` | flash | 2026-05-29 | 256K → 256K | $0.20 | $1.21 |
 | `stepfun/stepaudio-2.5-chat` | base | 2026-05-09 | — → — | $1.95 | $4.79 |
 | `stepfun/stepaudio-2.5-asr` | base | 2026-04-24 | — → — | — | — |
