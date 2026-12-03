@@ -1,8 +1,8 @@
 # Frontier Models
 
-Generated: 2026-12-01
+Generated: 2026-12-03
 Source: models.dev
-91 frontier models across 17 providers (scope: creators).
+84 frontier models across 17 providers (scope: creators).
 
 Costs are per 1M tokens. Context is the token limit (input → output).
 
@@ -40,7 +40,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
 | `cohere/north-small-translate-1.0` | lite | 2026-09-09 | 33K → 16K | $0.00 | $0.00 |
-| `cohere/north-mini-code-1-0` | mini | 2026-06-09 | 256K → 64K | $0.00 | $0.00 |
+| `cohere/north-mini-code-1.0` | mini | 2026-06-09 | 256K → 64K | $0.00 | $0.00 |
 | `cohere/command-a-plus-05-2026` | base | 2026-05-20 | 128K → 64K | $0.00 | $0.00 |
 
 ## deepseek
@@ -64,8 +64,6 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | `google/gemini-3-pro-image` | pro | 2026-05-28 | 66K → 33K | $2.00 | $12.00 |
 | `google/gemini-embedding-2` | base | 2026-04-22 | 8K → 1 | $0.20 | $0.00 |
 | `google/deep-research-max-preview-04-2026` | base | 2026-04-21 | 1049K → 66K | $2.00 | $12.00 |
-| `google/gemma-4-26b-a4b-it` | base | 2026-04-02 | 262K → 33K | $0.00 | $0.00 |
-| `google/gemma-4-31b-it` | base | 2026-04-02 | 262K → 33K | $0.00 | $0.00 |
 
 ## inception
 
@@ -85,10 +83,10 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
+| `mistral/zai-glm-5-4` | base | 2026-11-23 | 1049K → 128K | $1.40 | $4.40 |
 | `mistral/deepseek-v4-1-flash-1017` | flash | 2026-10-17 | 1049K → 128K | $0.30 | $1.20 |
 | `mistral/mistral-large-4` | base | 2026-10-05 | 1049K → 262K | $0.70 | $2.10 |
 | `mistral/zai-glm-5-3-flash` | flash | 2026-08-26 | 1049K → 131K | $0.15 | $0.50 |
-| `mistral/zai-glm-5-3` | base | 2026-08-14 | 1049K → 131K | $1.40 | $4.40 |
 
 ## moonshotai
 
@@ -102,6 +100,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
+| `morph/morph-ergo` | base | 2026-12-01 | 1049K → 131K | $1.00 | $3.00 |
 | `morph/morph-kimik31` | base | 2026-10-23 | 1049K → 1049K | $2.50 | $14.00 |
 | `morph/morph-dsv41flash-1017` | base | 2026-10-17 | 1049K → 1049K | $0.12 | $0.80 |
 | `morph/morph-dsv41flash` | base | 2026-09-10 | 1049K → 1049K | $0.12 | $0.80 |
@@ -133,7 +132,6 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | `sarvam/deepseekv4.1-flash-1017-interactive` | flash | 2026-10-17 | 1049K → 384K | $0.27 | $1.12 |
 | `sarvam/glm5.3-flash` | flash | 2026-08-26 | 1049K → 131K | $0.14 | $0.48 |
 | `sarvam/glm5.3` | base | 2026-08-14 | 1049K → 131K | $1.34 | $4.15 |
-| `sarvam/gemma4` | base | 2026-04-02 | 262K → 33K | $0.37 | $0.96 |
 
 ## stepfun
 
@@ -172,12 +170,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
-| `zai/glm-5.3-flashx-legal` | base | 2026-11-02 | 1000K → 131K | $0.37 | $1.25 |
+| `zhipuai/glm-5.4` | base | 2026-11-23 | 1000K → 131K | $1.20 | $4.18 |
 | `zhipuai/glm-5.3-flashx-legal` | base | 2026-11-02 | 1000K → 131K | $0.30 | $1.05 |
-| `zai/glm-5.3-flashx` | base | 2026-09-18 | 1000K → 131K | $0.37 | $1.25 |
 | `zhipuai/glm-5.3-flashx` | base | 2026-09-18 | 1000K → 131K | $0.30 | $1.05 |
-| `zai/glm-5.3-flash` | flash | 2026-08-26 | 1000K → 131K | $0.15 | $0.50 |
 | `zhipuai/glm-5.3-flash` | flash | 2026-08-26 | 1000K → 131K | $0.12 | $0.42 |
-| `zhipuai/glm-5.3` | base | 2026-08-14 | 1000K → 131K | $1.20 | $4.18 |
-| `zai/glm-5v-turbo` | lite | 2026-04-01 | 200K → 131K | $1.20 | $4.00 |
-| `zhipuai/glm-5v-turbo` | lite | 2026-04-01 | 200K → 131K | $0.75 | $3.29 |
