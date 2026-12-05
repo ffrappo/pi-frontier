@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "models": {
     "alibaba/deepseek-v4-flash-0731": {
       "frontier": {
@@ -85,10 +85,19 @@
           "max_output_tokens": 128000
         },
         {
+          "provider": "kilo",
+          "model_key": "kilo/deepseek/deepseek-v4-flash-0731",
+          "model_id": "deepseek/deepseek-v4-flash-0731",
+          "input_cost": 0.0458,
+          "output_cost": 0.27,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 943718
+        },
+        {
           "provider": "openrouter",
           "model_key": "openrouter/deepseek/deepseek-v4-flash-0731",
           "model_id": "deepseek/deepseek-v4-flash-0731",
-          "input_cost": 0.0456,
+          "input_cost": 0.0458,
           "output_cost": 0.27,
           "max_input_tokens": 1048576,
           "max_output_tokens": 384000
@@ -200,15 +209,6 @@
           "output_cost": 0.495,
           "max_input_tokens": 1048576,
           "max_output_tokens": 1048576
-        },
-        {
-          "provider": "kilo",
-          "model_key": "kilo/deepseek/deepseek-v4-flash-0731",
-          "model_id": "deepseek/deepseek-v4-flash-0731",
-          "input_cost": 0.13,
-          "output_cost": 0.23,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 943718
         },
         {
           "provider": "merge-gateway",
@@ -738,15 +738,6 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/reka-ai/glm-5.3",
-          "model_id": "reka-ai/glm-5.3",
-          "input_cost": 0.45,
-          "output_cost": 1.8,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 262144
-        },
-        {
-          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/entrim/glm-5.3",
           "model_id": "entrim/glm-5.3",
           "input_cost": 0.45,
@@ -762,6 +753,15 @@
           "output_cost": 2,
           "max_input_tokens": 1000000,
           "max_output_tokens": 131072
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/reka-ai/glm-5.3",
+          "model_id": "reka-ai/glm-5.3",
+          "input_cost": 0.5,
+          "output_cost": 2,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 262144
         },
         {
           "provider": "cortecs",
@@ -984,7 +984,7 @@
           "model_key": "inceptron/zai-org/GLM-5.3",
           "model_id": "zai-org/GLM-5.3",
           "input_cost": 1,
-          "output_cost": 2.961,
+          "output_cost": 2.82,
           "max_input_tokens": 1048576,
           "max_output_tokens": 1048576
         },
@@ -1377,30 +1377,12 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/alibaba/glm-5.3",
-          "model_id": "alibaba/glm-5.3",
+          "model_key": "llmgateway-providers/cloudflare/glm-5.3",
+          "model_id": "cloudflare/glm-5.3",
           "input_cost": 1.4,
           "output_cost": 4.4,
           "max_input_tokens": 1048576,
           "max_output_tokens": 131072
-        },
-        {
-          "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/together-ai/glm-5.3",
-          "model_id": "together-ai/glm-5.3",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 943717
-        },
-        {
-          "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/zai/glm-5.3",
-          "model_id": "zai/glm-5.3",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 128000
         },
         {
           "provider": "llmgateway-providers",
@@ -1413,8 +1395,17 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/fireworks/glm-5.3",
-          "model_id": "fireworks/glm-5.3",
+          "model_key": "llmgateway-providers/together-ai/glm-5.3",
+          "model_id": "together-ai/glm-5.3",
+          "input_cost": 1.4,
+          "output_cost": 4.4,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 943717
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/alibaba/glm-5.3",
+          "model_id": "alibaba/glm-5.3",
           "input_cost": 1.4,
           "output_cost": 4.4,
           "max_input_tokens": 1048576,
@@ -1431,8 +1422,17 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/cloudflare/glm-5.3",
-          "model_id": "cloudflare/glm-5.3",
+          "model_key": "llmgateway-providers/zai/glm-5.3",
+          "model_id": "zai/glm-5.3",
+          "input_cost": 1.4,
+          "output_cost": 4.4,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 128000
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/fireworks/glm-5.3",
+          "model_id": "fireworks/glm-5.3",
           "input_cost": 1.4,
           "output_cost": 4.4,
           "max_input_tokens": 1048576,
@@ -1463,15 +1463,6 @@
           "input_cost": 1.4,
           "output_cost": 4.4,
           "max_input_tokens": 1048560,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "nano-gpt",
-          "model_key": "nano-gpt/TEE/glm-5.3",
-          "model_id": "TEE/glm-5.3",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1048576,
           "max_output_tokens": 131072
         },
         {
@@ -1772,6 +1763,15 @@
           "max_output_tokens": 131072
         },
         {
+          "provider": "nano-gpt",
+          "model_key": "nano-gpt/TEE/glm-5.3",
+          "model_id": "TEE/glm-5.3",
+          "input_cost": 1.8,
+          "output_cost": 5.75,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 131072
+        },
+        {
           "provider": "nearai",
           "model_key": "nearai/z-ai/glm-5.3",
           "model_id": "z-ai/glm-5.3",
@@ -1822,8 +1822,8 @@
           "model_id": "GLM-5.3",
           "input_cost": 2.8,
           "output_cost": 8.8,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 1048576
+          "max_input_tokens": 131072,
+          "max_output_tokens": 131072
         },
         {
           "provider": "agentrouter",
@@ -2106,21 +2106,21 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/canopywave/kimi-k3.1-pro",
-          "model_id": "canopywave/kimi-k3.1-pro",
-          "input_cost": 1.9,
-          "output_cost": 9.5,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 1000000
-        },
-        {
-          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/scx-ai-gp/kimi-k3.1-pro",
           "model_id": "scx-ai-gp/kimi-k3.1-pro",
           "input_cost": 1.9,
           "output_cost": 9.5,
           "max_input_tokens": 1048576,
           "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/canopywave/kimi-k3.1-pro",
+          "model_id": "canopywave/kimi-k3.1-pro",
+          "input_cost": 1.9,
+          "output_cost": 9.5,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 1000000
         },
         {
           "provider": "moonshotai-cn",
@@ -2250,6 +2250,33 @@
         },
         {
           "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/moonshot/kimi-k3.1-pro",
+          "model_id": "moonshot/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/runpod/kimi-k3.1-pro",
+          "model_id": "runpod/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/together-ai/kimi-k3.1-pro",
+          "model_id": "together-ai/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/alibaba/kimi-k3.1-pro",
           "model_id": "alibaba/kimi-k3.1-pro",
           "input_cost": 2,
@@ -2268,8 +2295,8 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/together-ai/kimi-k3.1-pro",
-          "model_id": "together-ai/kimi-k3.1-pro",
+          "model_key": "llmgateway-providers/reka-ai/kimi-k3.1-pro",
+          "model_id": "reka-ai/kimi-k3.1-pro",
           "input_cost": 2,
           "output_cost": 10,
           "max_input_tokens": 1048576,
@@ -2286,39 +2313,12 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/reka-ai/kimi-k3.1-pro",
-          "model_id": "reka-ai/kimi-k3.1-pro",
-          "input_cost": 2,
-          "output_cost": 10,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 1048576
-        },
-        {
-          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/fireworks/kimi-k3.1-pro",
           "model_id": "fireworks/kimi-k3.1-pro",
           "input_cost": 2,
           "output_cost": 10,
           "max_input_tokens": 1040384,
           "max_output_tokens": 1040384
-        },
-        {
-          "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/runpod/kimi-k3.1-pro",
-          "model_id": "runpod/kimi-k3.1-pro",
-          "input_cost": 2,
-          "output_cost": 10,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 1048576
-        },
-        {
-          "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/moonshot/kimi-k3.1-pro",
-          "model_id": "moonshot/kimi-k3.1-pro",
-          "input_cost": 2,
-          "output_cost": 10,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 1048576
         },
         {
           "provider": "logits",
@@ -2794,7 +2794,7 @@
           "model_key": "openrouter/moonshotai/kimi-k3",
           "model_id": "moonshotai/kimi-k3",
           "input_cost": 0.192,
-          "output_cost": 16,
+          "output_cost": 15.9,
           "max_input_tokens": 1048576,
           "max_output_tokens": 1048576
         },
@@ -3295,8 +3295,8 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/alibaba/kimi-k3",
-          "model_id": "alibaba/kimi-k3",
+          "model_key": "llmgateway-providers/moonshot/kimi-k3",
+          "model_id": "moonshot/kimi-k3",
           "input_cost": 3,
           "output_cost": 15,
           "max_input_tokens": 1048576,
@@ -3304,17 +3304,17 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/together-ai/kimi-k3",
-          "model_id": "together-ai/kimi-k3",
+          "model_key": "llmgateway-providers/aws-bedrock/kimi-k3",
+          "model_id": "aws-bedrock/kimi-k3",
           "input_cost": 3,
           "output_cost": 15,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 1000000
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/runware/kimi-k3",
-          "model_id": "runware/kimi-k3",
+          "model_key": "llmgateway-providers/runpod/kimi-k3",
+          "model_id": "runpod/kimi-k3",
           "input_cost": 3,
           "output_cost": 15,
           "max_input_tokens": 1048576,
@@ -3340,26 +3340,17 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/aws-bedrock/kimi-k3",
-          "model_id": "aws-bedrock/kimi-k3",
+          "model_key": "llmgateway-providers/together-ai/kimi-k3",
+          "model_id": "together-ai/kimi-k3",
           "input_cost": 3,
           "output_cost": 15,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 1048576
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 1000000
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/fireworks/kimi-k3",
-          "model_id": "fireworks/kimi-k3",
-          "input_cost": 3,
-          "output_cost": 15,
-          "max_input_tokens": 1040384,
-          "max_output_tokens": 1040384
-        },
-        {
-          "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/runpod/kimi-k3",
-          "model_id": "runpod/kimi-k3",
+          "model_key": "llmgateway-providers/alibaba/kimi-k3",
+          "model_id": "alibaba/kimi-k3",
           "input_cost": 3,
           "output_cost": 15,
           "max_input_tokens": 1048576,
@@ -3376,12 +3367,21 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/moonshot/kimi-k3",
-          "model_id": "moonshot/kimi-k3",
+          "model_key": "llmgateway-providers/runware/kimi-k3",
+          "model_id": "runware/kimi-k3",
           "input_cost": 3,
           "output_cost": 15,
           "max_input_tokens": 1048576,
           "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/fireworks/kimi-k3",
+          "model_id": "fireworks/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1040384,
+          "max_output_tokens": 1040384
         },
         {
           "provider": "merge-gateway",
@@ -4229,20 +4229,20 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/alibaba/qwen3.8-max",
-          "model_id": "alibaba/qwen3.8-max",
-          "input_cost": 2,
-          "output_cost": 6,
-          "max_input_tokens": 983616,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/novita/qwen3.8-max",
           "model_id": "novita/qwen3.8-max",
           "input_cost": 2,
           "output_cost": 6,
           "max_input_tokens": 1000000,
+          "max_output_tokens": 131072
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/alibaba/qwen3.8-max",
+          "model_id": "alibaba/qwen3.8-max",
+          "input_cost": 2,
+          "output_cost": 6,
+          "max_input_tokens": 983616,
           "max_output_tokens": 131072
         },
         {
@@ -4622,6 +4622,15 @@
         },
         {
           "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/novita/qwen3.8-flash",
+          "model_id": "novita/qwen3.8-flash",
+          "input_cost": 0.15,
+          "output_cost": 0.47,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 131072
+        },
+        {
+          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/alibaba/qwen3.8-flash",
           "model_id": "alibaba/qwen3.8-flash",
           "input_cost": 0.15,
@@ -4635,15 +4644,6 @@
           "model_id": "canopywave/qwen3.8-flash",
           "input_cost": 0.15,
           "output_cost": 0.5,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/novita/qwen3.8-flash",
-          "model_id": "novita/qwen3.8-flash",
-          "input_cost": 0.15,
-          "output_cost": 0.47,
           "max_input_tokens": 1000000,
           "max_output_tokens": 131072
         },
@@ -4808,237 +4808,6 @@
           "output_cost": null,
           "max_input_tokens": 1000000,
           "max_output_tokens": 131072
-        }
-      ]
-    },
-    "alibaba/qwen3.6-27b": {
-      "frontier": {
-        "provider": "alibaba",
-        "providerClass": "creator",
-        "family": "qwen-27b",
-        "model_key": "alibaba/qwen3.6-27b",
-        "version": "3.6 / 2026-04-22",
-        "tier": "base",
-        "release_date": "2026-04-22",
-        "last_updated": "2026-04-22",
-        "max_input_tokens": 262144,
-        "max_output_tokens": 65536,
-        "input_cost": 6e-7,
-        "output_cost": 0.0000036000000000000003,
-        "reasoning": true,
-        "tool_call": true,
-        "attachment": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "knowledge": null
-      },
-      "routes": [
-        {
-          "provider": "qvac",
-          "model_key": "qvac/qwen3.6-27b",
-          "model_id": "qwen3.6-27b",
-          "input_cost": 0,
-          "output_cost": 0,
-          "max_input_tokens": 262144,
-          "max_output_tokens": 65536
-        },
-        {
-          "provider": "llmgateway",
-          "model_key": "llmgateway/qwen3.6-27b",
-          "model_id": "qwen3.6-27b",
-          "input_cost": 0.12,
-          "output_cost": 1.08,
-          "max_input_tokens": 16384,
-          "max_output_tokens": 16384
-        },
-        {
-          "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/greenference/qwen3.6-27b",
-          "model_id": "greenference/qwen3.6-27b",
-          "input_cost": 0.12,
-          "output_cost": 1.08,
-          "max_input_tokens": 16384,
-          "max_output_tokens": 8192
-        },
-        {
-          "provider": "kilo",
-          "model_key": "kilo/qwen/qwen3.6-27b",
-          "model_id": "qwen/qwen3.6-27b",
-          "input_cost": 0.25,
-          "output_cost": 2,
-          "max_input_tokens": 262144,
-          "max_output_tokens": 65536
-        },
-        {
-          "provider": "nano-gpt",
-          "model_key": "nano-gpt/TEE/qwen3.6-27b",
-          "model_id": "TEE/qwen3.6-27b",
-          "input_cost": 0.25,
-          "output_cost": 2,
-          "max_input_tokens": 262144,
-          "max_output_tokens": 65536
-        },
-        {
-          "provider": "nano-gpt",
-          "model_key": "nano-gpt/qwen/qwen3.6-27b",
-          "model_id": "qwen/qwen3.6-27b",
-          "input_cost": 0.25,
-          "output_cost": 2,
-          "max_input_tokens": 262144,
-          "max_output_tokens": 65536
-        },
-        {
-          "provider": "siliconflow",
-          "model_key": "siliconflow/Qwen/Qwen3.6-27B",
-          "model_id": "Qwen/Qwen3.6-27B",
-          "input_cost": 0.3,
-          "output_cost": 3.2,
-          "max_input_tokens": 262144,
-          "max_output_tokens": 262144
-        },
-        {
-          "provider": "ambient",
-          "model_key": "ambient/qwen/qwen3.6-27b",
-          "model_id": "qwen/qwen3.6-27b",
-          "input_cost": 0.32,
-          "output_cost": 3.2,
-          "max_input_tokens": 32768,
-          "max_output_tokens": 8192
-        },
-        {
-          "provider": "concentrate",
-          "model_key": "concentrate/qwen3.6-27b",
-          "model_id": "qwen3.6-27b",
-          "input_cost": 0.32,
-          "output_cost": 3.2,
-          "max_input_tokens": 262144,
-          "max_output_tokens": 32768
-        },
-        {
-          "provider": "deepinfra",
-          "model_key": "deepinfra/Qwen/Qwen3.6-27B",
-          "model_id": "Qwen/Qwen3.6-27B",
-          "input_cost": 0.32,
-          "output_cost": 3.2,
-          "max_input_tokens": 262144,
-          "max_output_tokens": 65536
-        },
-        {
-          "provider": "huggingface",
-          "model_key": "huggingface/Qwen/Qwen3.6-27B",
-          "model_id": "Qwen/Qwen3.6-27B",
-          "input_cost": 0.32,
-          "output_cost": 3.2,
-          "max_input_tokens": 262144,
-          "max_output_tokens": 65536
-        },
-        {
-          "provider": "openrouter",
-          "model_key": "openrouter/qwen/qwen3.6-27b",
-          "model_id": "qwen/qwen3.6-27b",
-          "input_cost": 0.32,
-          "output_cost": 3.2,
-          "max_input_tokens": 262144,
-          "max_output_tokens": 81920
-        },
-        {
-          "provider": "phala",
-          "model_key": "phala/qwen/qwen3.6-27b",
-          "model_id": "qwen/qwen3.6-27b",
-          "input_cost": 0.32,
-          "output_cost": 3.25,
-          "max_input_tokens": 262144,
-          "max_output_tokens": 65536
-        },
-        {
-          "provider": "merge-gateway",
-          "model_key": "merge-gateway/qwen/qwen3.6-27b",
-          "model_id": "qwen/qwen3.6-27b",
-          "input_cost": 0.4126,
-          "output_cost": 2.4754,
-          "max_input_tokens": 256000,
-          "max_output_tokens": 64000
-        },
-        {
-          "provider": "cortecs",
-          "model_key": "cortecs/qwen3.6-27b",
-          "model_id": "qwen3.6-27b",
-          "input_cost": 0.446,
-          "output_cost": 3.008,
-          "max_input_tokens": 262000,
-          "max_output_tokens": 262000
-        },
-        {
-          "provider": "alibaba-cn",
-          "model_key": "alibaba-cn/qwen3.6-27b",
-          "model_id": "qwen3.6-27b",
-          "input_cost": 0.449149,
-          "output_cost": 2.694894,
-          "max_input_tokens": 262144,
-          "max_output_tokens": 65536
-        },
-        {
-          "provider": "siliconflow-cn",
-          "model_key": "siliconflow-cn/Qwen/Qwen3.6-27B",
-          "model_id": "Qwen/Qwen3.6-27B",
-          "input_cost": 0.44980438,
-          "output_cost": 2.69882628,
-          "max_input_tokens": 262144,
-          "max_output_tokens": 65536
-        },
-        {
-          "provider": "ovhcloud",
-          "model_key": "ovhcloud/qwen3.6-27b",
-          "model_id": "qwen3.6-27b",
-          "input_cost": 0.47,
-          "output_cost": 3.19,
-          "max_input_tokens": 262144,
-          "max_output_tokens": 262144
-        },
-        {
-          "provider": "stackit",
-          "model_key": "stackit/Qwen/Qwen3.6-27B",
-          "model_id": "Qwen/Qwen3.6-27B",
-          "input_cost": 0.53,
-          "output_cost": 0.76,
-          "max_input_tokens": 262144,
-          "max_output_tokens": 16384
-        },
-        {
-          "provider": "alibaba",
-          "model_key": "alibaba/qwen3.6-27b",
-          "model_id": "qwen3.6-27b",
-          "input_cost": 0.6,
-          "output_cost": 3.6,
-          "max_input_tokens": 262144,
-          "max_output_tokens": 65536
-        },
-        {
-          "provider": "tokenharbor",
-          "model_key": "tokenharbor/qwen3.6-27b",
-          "model_id": "qwen3.6-27b",
-          "input_cost": 0.6,
-          "output_cost": 3.6,
-          "max_input_tokens": 262144,
-          "max_output_tokens": 65536
-        },
-        {
-          "provider": "vercel",
-          "model_key": "vercel/alibaba/qwen3.6-27b",
-          "model_id": "alibaba/qwen3.6-27b",
-          "input_cost": 0.6,
-          "output_cost": 3.6,
-          "max_input_tokens": 256000,
-          "max_output_tokens": 65536
         }
       ]
     },
@@ -5461,6 +5230,165 @@
         }
       ]
     },
+    "alibaba/qwen4-35b-a3b": {
+      "frontier": {
+        "provider": "alibaba",
+        "providerClass": "creator",
+        "family": "qwen4-35b-a3b",
+        "model_key": "alibaba/qwen4-35b-a3b",
+        "version": "2026-12-04",
+        "tier": "base",
+        "release_date": "2026-12-04",
+        "last_updated": "2026-12-04",
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 262144,
+        "input_cost": 6e-8,
+        "output_cost": 3.6e-7,
+        "reasoning": true,
+        "tool_call": true,
+        "attachment": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": true,
+        "knowledge": null
+      },
+      "routes": [
+        {
+          "provider": "nano-gpt",
+          "model_key": "nano-gpt/qwen/qwen4-35b-a3b",
+          "model_id": "qwen/qwen4-35b-a3b",
+          "input_cost": 0.0225,
+          "output_cost": 0.15,
+          "max_input_tokens": 262144,
+          "max_output_tokens": 32768
+        },
+        {
+          "provider": "kilo",
+          "model_key": "kilo/qwen/qwen4-35b-a3b",
+          "model_id": "qwen/qwen4-35b-a3b",
+          "input_cost": 0.03,
+          "output_cost": 0.18,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 65536
+        },
+        {
+          "provider": "huggingface",
+          "model_key": "huggingface/Qwen/Qwen4-35B-A3B",
+          "model_id": "Qwen/Qwen4-35B-A3B",
+          "input_cost": 0.04,
+          "output_cost": 0.3,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 262144
+        },
+        {
+          "provider": "engy",
+          "model_key": "engy/qwen4-35b-a3b",
+          "model_id": "qwen4-35b-a3b",
+          "input_cost": 0.042,
+          "output_cost": 0.252,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 65536
+        },
+        {
+          "provider": "empiriolabs",
+          "model_key": "empiriolabs/qwen4-35b-a3b",
+          "model_id": "qwen4-35b-a3b",
+          "input_cost": 0.057,
+          "output_cost": 0.339,
+          "max_input_tokens": 131072,
+          "max_output_tokens": 33792
+        },
+        {
+          "provider": "alibaba-cn",
+          "model_key": "alibaba-cn/qwen4-35b-a3b",
+          "model_id": "qwen4-35b-a3b",
+          "input_cost": 0.059939,
+          "output_cost": 0.359633,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 262144
+        },
+        {
+          "provider": "alibaba",
+          "model_key": "alibaba/qwen4-35b-a3b",
+          "model_id": "qwen4-35b-a3b",
+          "input_cost": 0.06,
+          "output_cost": 0.36,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 262144
+        },
+        {
+          "provider": "edenai",
+          "model_key": "edenai/qwen4-35b-a3b",
+          "model_id": "qwen4-35b-a3b",
+          "input_cost": 0.06,
+          "output_cost": 0.36,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 262144
+        },
+        {
+          "provider": "llmgateway",
+          "model_key": "llmgateway/qwen4-35b-a3b",
+          "model_id": "qwen4-35b-a3b",
+          "input_cost": 0.06,
+          "output_cost": 0.36,
+          "max_input_tokens": 991808,
+          "max_output_tokens": 262144
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/alibaba/qwen4-35b-a3b",
+          "model_id": "alibaba/qwen4-35b-a3b",
+          "input_cost": 0.06,
+          "output_cost": 0.36,
+          "max_input_tokens": 991808,
+          "max_output_tokens": 131072
+        },
+        {
+          "provider": "openrouter",
+          "model_key": "openrouter/qwen/qwen4-35b-a3b",
+          "model_id": "qwen/qwen4-35b-a3b",
+          "input_cost": 0.06,
+          "output_cost": 0.36,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 65536
+        },
+        {
+          "provider": "prime",
+          "model_key": "prime/qwen/qwen4-35b-a3b",
+          "model_id": "qwen/qwen4-35b-a3b",
+          "input_cost": 0.06,
+          "output_cost": 0.36,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 65536
+        },
+        {
+          "provider": "vercel",
+          "model_key": "vercel/alibaba/qwen4-35b-a3b",
+          "model_id": "alibaba/qwen4-35b-a3b",
+          "input_cost": 0.06,
+          "output_cost": 0.36,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 262144
+        },
+        {
+          "provider": "hyper",
+          "model_key": "hyper/qwen4-35b-a3b",
+          "model_id": "qwen4-35b-a3b",
+          "input_cost": 0.1,
+          "output_cost": 0.4,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 256000
+        }
+      ]
+    },
     "anthropic/claude-haiku-5-5": {
       "frontier": {
         "provider": "anthropic",
@@ -5620,8 +5548,8 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/vertex-anthropic/claude-haiku-5-5",
-          "model_id": "vertex-anthropic/claude-haiku-5-5",
+          "model_key": "llmgateway-providers/anthropic/claude-haiku-5-5",
+          "model_id": "anthropic/claude-haiku-5-5",
           "input_cost": 0.1,
           "output_cost": 0.5,
           "max_input_tokens": 1000000,
@@ -5629,8 +5557,8 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/anthropic/claude-haiku-5-5",
-          "model_id": "anthropic/claude-haiku-5-5",
+          "model_key": "llmgateway-providers/vertex-anthropic/claude-haiku-5-5",
+          "model_id": "vertex-anthropic/claude-haiku-5-5",
           "input_cost": 0.1,
           "output_cost": 0.5,
           "max_input_tokens": 1000000,
@@ -5986,15 +5914,6 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/vertex-anthropic/claude-opus-5-5",
-          "model_id": "vertex-anthropic/claude-opus-5-5",
-          "input_cost": 4,
-          "output_cost": 20,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 128000
-        },
-        {
-          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/anthropic/claude-opus-5-5",
           "model_id": "anthropic/claude-opus-5-5",
           "input_cost": 4,
@@ -6004,8 +5923,8 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/azure-anthropic/claude-opus-5-5",
-          "model_id": "azure-anthropic/claude-opus-5-5",
+          "model_key": "llmgateway-providers/vertex-anthropic/claude-opus-5-5",
+          "model_id": "vertex-anthropic/claude-opus-5-5",
           "input_cost": 4,
           "output_cost": 20,
           "max_input_tokens": 1000000,
@@ -6015,6 +5934,15 @@
           "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/aws-bedrock/claude-opus-5-5",
           "model_id": "aws-bedrock/claude-opus-5-5",
+          "input_cost": 4,
+          "output_cost": 20,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 128000
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/azure-anthropic/claude-opus-5-5",
+          "model_id": "azure-anthropic/claude-opus-5-5",
           "input_cost": 4,
           "output_cost": 20,
           "max_input_tokens": 1000000,
@@ -6361,15 +6289,6 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/vertex-anthropic/claude-sonnet-5-5",
-          "model_id": "vertex-anthropic/claude-sonnet-5-5",
-          "input_cost": 2,
-          "output_cost": 10,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 128000
-        },
-        {
-          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/anthropic/claude-sonnet-5-5",
           "model_id": "anthropic/claude-sonnet-5-5",
           "input_cost": 2,
@@ -6379,8 +6298,8 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/azure-anthropic/claude-sonnet-5-5",
-          "model_id": "azure-anthropic/claude-sonnet-5-5",
+          "model_key": "llmgateway-providers/vertex-anthropic/claude-sonnet-5-5",
+          "model_id": "vertex-anthropic/claude-sonnet-5-5",
           "input_cost": 2,
           "output_cost": 10,
           "max_input_tokens": 1000000,
@@ -6390,6 +6309,15 @@
           "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/aws-bedrock/claude-sonnet-5-5",
           "model_id": "aws-bedrock/claude-sonnet-5-5",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 128000
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/azure-anthropic/claude-sonnet-5-5",
+          "model_id": "azure-anthropic/claude-sonnet-5-5",
           "input_cost": 2,
           "output_cost": 10,
           "max_input_tokens": 1000000,
@@ -6655,8 +6583,8 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/vertex-anthropic/claude-fable-5-2",
-          "model_id": "vertex-anthropic/claude-fable-5-2",
+          "model_key": "llmgateway-providers/anthropic/claude-fable-5-2",
+          "model_id": "anthropic/claude-fable-5-2",
           "input_cost": 8,
           "output_cost": 40,
           "max_input_tokens": 1000000,
@@ -6664,8 +6592,8 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/anthropic/claude-fable-5-2",
-          "model_id": "anthropic/claude-fable-5-2",
+          "model_key": "llmgateway-providers/vertex-anthropic/claude-fable-5-2",
+          "model_id": "vertex-anthropic/claude-fable-5-2",
           "input_cost": 8,
           "output_cost": 40,
           "max_input_tokens": 1000000,
@@ -6777,12 +6705,12 @@
         }
       ]
     },
-    "cohere/north-mini-code-1.0": {
+    "cohere/north-mini-code-1-0": {
       "frontier": {
         "provider": "cohere",
         "providerClass": "creator",
         "family": "north",
-        "model_key": "cohere/north-mini-code-1.0",
+        "model_key": "cohere/north-mini-code-1-0",
         "version": "1.0 / 2026-06-09",
         "tier": "mini",
         "release_date": "2026-06-09",
@@ -6808,8 +6736,8 @@
       "routes": [
         {
           "provider": "cohere",
-          "model_key": "cohere/north-mini-code-1.0",
-          "model_id": "north-mini-code-1.0",
+          "model_key": "cohere/north-mini-code-1-0",
+          "model_id": "north-mini-code-1-0",
           "input_cost": 0,
           "output_cost": 0,
           "max_input_tokens": 256000,
@@ -7072,6 +7000,24 @@
           "max_output_tokens": 384000
         },
         {
+          "provider": "kilo",
+          "model_key": "kilo/deepseek/deepseek-v4-pro",
+          "model_id": "deepseek/deepseek-v4-pro",
+          "input_cost": 0.43278,
+          "output_cost": 1.5356,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 393216
+        },
+        {
+          "provider": "openrouter",
+          "model_key": "openrouter/deepseek/deepseek-v4-pro",
+          "model_id": "deepseek/deepseek-v4-pro",
+          "input_cost": 0.43278,
+          "output_cost": 1.5356,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 393216
+        },
+        {
           "provider": "modelis",
           "model_key": "modelis/deepseek-v4-pro",
           "model_id": "deepseek-v4-pro",
@@ -7088,6 +7034,15 @@
           "output_cost": 0.87,
           "max_input_tokens": 1000000,
           "max_output_tokens": 384000
+        },
+        {
+          "provider": "huggingface",
+          "model_key": "huggingface/deepseek-ai/DeepSeek-V4-Pro",
+          "model_id": "deepseek-ai/DeepSeek-V4-Pro",
+          "input_cost": 0.44292,
+          "output_cost": 1.5356,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 393216
         },
         {
           "provider": "jzstoken",
@@ -7163,20 +7118,20 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/tencent/deepseek-v4-pro",
-          "model_id": "tencent/deepseek-v4-pro",
-          "input_cost": 0.66,
-          "output_cost": 1.98,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 393216
-        },
-        {
-          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/deepseek/deepseek-v4-pro",
           "model_id": "deepseek/deepseek-v4-pro",
           "input_cost": 0.66,
           "output_cost": 1.98,
           "max_input_tokens": 1050000,
+          "max_output_tokens": 393216
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/tencent/deepseek-v4-pro",
+          "model_id": "tencent/deepseek-v4-pro",
+          "input_cost": 0.66,
+          "output_cost": 1.98,
+          "max_input_tokens": 1000000,
           "max_output_tokens": 393216
         },
         {
@@ -7261,33 +7216,6 @@
           "max_output_tokens": 384000
         },
         {
-          "provider": "openrouter",
-          "model_key": "openrouter/deepseek/deepseek-v4-pro",
-          "model_id": "deepseek/deepseek-v4-pro",
-          "input_cost": 0.7336,
-          "output_cost": 1.5181,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 393216
-        },
-        {
-          "provider": "huggingface",
-          "model_key": "huggingface/deepseek-ai/DeepSeek-V4-Pro",
-          "model_id": "deepseek-ai/DeepSeek-V4-Pro",
-          "input_cost": 0.89,
-          "output_cost": 1.5069,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 393216
-        },
-        {
-          "provider": "kilo",
-          "model_key": "kilo/deepseek/deepseek-v4-pro",
-          "model_id": "deepseek/deepseek-v4-pro",
-          "input_cost": 0.89,
-          "output_cost": 1.5069,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 393216
-        },
-        {
           "provider": "unorouter",
           "model_key": "unorouter/deepseek-v4-pro",
           "model_id": "deepseek-v4-pro",
@@ -7352,21 +7280,21 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/alibaba/deepseek-v4-pro",
-          "model_id": "alibaba/deepseek-v4-pro",
-          "input_cost": 1.32,
-          "output_cost": 3.96,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 393216
-        },
-        {
-          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/together-ai/deepseek-v4-pro",
           "model_id": "together-ai/deepseek-v4-pro",
           "input_cost": 1.32,
           "output_cost": 3.96,
           "max_input_tokens": 1048576,
           "max_output_tokens": 163840
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/alibaba/deepseek-v4-pro",
+          "model_id": "alibaba/deepseek-v4-pro",
+          "input_cost": 1.32,
+          "output_cost": 3.96,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 393216
         },
         {
           "provider": "llmgateway-providers",
@@ -8026,8 +7954,8 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/google-ai-studio/gemini-3.8-flash",
-          "model_id": "google-ai-studio/gemini-3.8-flash",
+          "model_key": "llmgateway-providers/google-vertex/gemini-3.8-flash",
+          "model_id": "google-vertex/gemini-3.8-flash",
           "input_cost": 0.75,
           "output_cost": 3.75,
           "max_input_tokens": 1048576,
@@ -8035,8 +7963,8 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/google-vertex/gemini-3.8-flash",
-          "model_id": "google-vertex/gemini-3.8-flash",
+          "model_key": "llmgateway-providers/google-ai-studio/gemini-3.8-flash",
+          "model_id": "google-ai-studio/gemini-3.8-flash",
           "input_cost": 0.75,
           "output_cost": 3.75,
           "max_input_tokens": 1048576,
@@ -8412,8 +8340,8 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/google-ai-studio/gemini-4-carbon",
-          "model_id": "google-ai-studio/gemini-4-carbon",
+          "model_key": "llmgateway-providers/google-vertex/gemini-4-carbon",
+          "model_id": "google-vertex/gemini-4-carbon",
           "input_cost": 4,
           "output_cost": 20,
           "max_input_tokens": 1048576,
@@ -8421,8 +8349,8 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/google-vertex/gemini-4-carbon",
-          "model_id": "google-vertex/gemini-4-carbon",
+          "model_key": "llmgateway-providers/google-ai-studio/gemini-4-carbon",
+          "model_id": "google-ai-studio/gemini-4-carbon",
           "input_cost": 4,
           "output_cost": 20,
           "max_input_tokens": 1048576,
@@ -8436,6 +8364,15 @@
           "output_cost": 20,
           "max_input_tokens": 1048576,
           "max_output_tokens": 32768
+        },
+        {
+          "provider": "nearai",
+          "model_key": "nearai/google/gemini-4-carbon",
+          "model_id": "google/gemini-4-carbon",
+          "input_cost": 4,
+          "output_cost": 20,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 65536
         },
         {
           "provider": "opencode",
@@ -8706,8 +8643,8 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/google-ai-studio/gemini-4-hydrogen",
-          "model_id": "google-ai-studio/gemini-4-hydrogen",
+          "model_key": "llmgateway-providers/google-vertex/gemini-4-hydrogen",
+          "model_id": "google-vertex/gemini-4-hydrogen",
           "input_cost": 1.5,
           "output_cost": 7.5,
           "max_input_tokens": 1048576,
@@ -8715,8 +8652,8 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/google-vertex/gemini-4-hydrogen",
-          "model_id": "google-vertex/gemini-4-hydrogen",
+          "model_key": "llmgateway-providers/google-ai-studio/gemini-4-hydrogen",
+          "model_id": "google-ai-studio/gemini-4-hydrogen",
           "input_cost": 1.5,
           "output_cost": 7.5,
           "max_input_tokens": 1048576,
@@ -9064,8 +9001,8 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/google-ai-studio/gemini-4-neon",
-          "model_id": "google-ai-studio/gemini-4-neon",
+          "model_key": "llmgateway-providers/google-vertex/gemini-4-neon",
+          "model_id": "google-vertex/gemini-4-neon",
           "input_cost": 3,
           "output_cost": 15,
           "max_input_tokens": 1048576,
@@ -9073,8 +9010,8 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/google-vertex/gemini-4-neon",
-          "model_id": "google-vertex/gemini-4-neon",
+          "model_key": "llmgateway-providers/google-ai-studio/gemini-4-neon",
+          "model_id": "google-ai-studio/gemini-4-neon",
           "input_cost": 3,
           "output_cost": 15,
           "max_input_tokens": 1048576,
@@ -9352,9 +9289,9 @@
           "max_output_tokens": 524288
         },
         {
-          "provider": "edenai",
-          "model_key": "edenai/minimax-m3.1-flash",
-          "model_id": "minimax-m3.1-flash",
+          "provider": "openrouter",
+          "model_key": "openrouter/minimax/minimax-m3.1-flash",
+          "model_id": "minimax/minimax-m3.1-flash",
           "input_cost": 0.075,
           "output_cost": 0.3,
           "max_input_tokens": 1048576,
@@ -9377,15 +9314,6 @@
           "output_cost": 0.5,
           "max_input_tokens": 1000000,
           "max_output_tokens": 524288
-        },
-        {
-          "provider": "openrouter",
-          "model_key": "openrouter/minimax/minimax-m3.1-flash",
-          "model_id": "minimax/minimax-m3.1-flash",
-          "input_cost": 0.11,
-          "output_cost": 0.44,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
         },
         {
           "provider": "huggingface",
@@ -9478,6 +9406,15 @@
           "max_output_tokens": 1048576
         },
         {
+          "provider": "edenai",
+          "model_key": "edenai/minimax-m3.1-flash",
+          "model_id": "minimax-m3.1-flash",
+          "input_cost": 0.15,
+          "output_cost": 0.6,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 524288
+        },
+        {
           "provider": "keln",
           "model_key": "keln/minimaxai/minimax-m3.1-flash",
           "model_id": "minimaxai/minimax-m3.1-flash",
@@ -9497,21 +9434,21 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/canopywave/minimax-m3.1-flash",
-          "model_id": "canopywave/minimax-m3.1-flash",
-          "input_cost": 0.15,
-          "output_cost": 0.6,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/together-ai/minimax-m3.1-flash",
           "model_id": "together-ai/minimax-m3.1-flash",
           "input_cost": 0.15,
           "output_cost": 0.6,
           "max_input_tokens": 1048576,
           "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/minimax/minimax-m3.1-flash",
+          "model_id": "minimax/minimax-m3.1-flash",
+          "input_cost": 0.15,
+          "output_cost": 0.6,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 524288
         },
         {
           "provider": "llmgateway-providers",
@@ -9524,12 +9461,12 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/minimax/minimax-m3.1-flash",
-          "model_id": "minimax/minimax-m3.1-flash",
+          "model_key": "llmgateway-providers/canopywave/minimax-m3.1-flash",
+          "model_id": "canopywave/minimax-m3.1-flash",
           "input_cost": 0.15,
           "output_cost": 0.6,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 524288
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 131072
         },
         {
           "provider": "merge-gateway",
@@ -9807,6 +9744,15 @@
           "max_output_tokens": 262144
         },
         {
+          "provider": "tencent-token-plan",
+          "model_key": "tencent-token-plan/minimax-m4",
+          "model_id": "minimax-m4",
+          "input_cost": 0.749235,
+          "output_cost": 2.996938,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 262144
+        },
+        {
           "provider": "concentrate",
           "model_key": "concentrate/minimax-m4",
           "model_id": "minimax-m4",
@@ -9852,6 +9798,15 @@
           "max_output_tokens": 262144
         },
         {
+          "provider": "nano-gpt",
+          "model_key": "nano-gpt/minimax/minimax-m4",
+          "model_id": "minimax/minimax-m4",
+          "input_cost": 0.8,
+          "output_cost": 3.1,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 524288
+        },
+        {
           "provider": "opencode-go",
           "model_key": "opencode-go/minimax-m4",
           "model_id": "minimax-m4",
@@ -9859,6 +9814,15 @@
           "output_cost": 3.1,
           "max_input_tokens": 1000000,
           "max_output_tokens": 262144
+        },
+        {
+          "provider": "openrouter",
+          "model_key": "openrouter/minimax/minimax-m4",
+          "model_id": "minimax/minimax-m4",
+          "input_cost": 0.8,
+          "output_cost": 3.1,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 524288
         },
         {
           "provider": "tencent-tokenhub",
@@ -10385,21 +10349,21 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/canopywave/kimi-k3.1-pro",
-          "model_id": "canopywave/kimi-k3.1-pro",
-          "input_cost": 1.9,
-          "output_cost": 9.5,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 1000000
-        },
-        {
-          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/scx-ai-gp/kimi-k3.1-pro",
           "model_id": "scx-ai-gp/kimi-k3.1-pro",
           "input_cost": 1.9,
           "output_cost": 9.5,
           "max_input_tokens": 1048576,
           "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/canopywave/kimi-k3.1-pro",
+          "model_id": "canopywave/kimi-k3.1-pro",
+          "input_cost": 1.9,
+          "output_cost": 9.5,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 1000000
         },
         {
           "provider": "moonshotai-cn",
@@ -10529,6 +10493,33 @@
         },
         {
           "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/moonshot/kimi-k3.1-pro",
+          "model_id": "moonshot/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/runpod/kimi-k3.1-pro",
+          "model_id": "runpod/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/together-ai/kimi-k3.1-pro",
+          "model_id": "together-ai/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/alibaba/kimi-k3.1-pro",
           "model_id": "alibaba/kimi-k3.1-pro",
           "input_cost": 2,
@@ -10547,8 +10538,8 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/together-ai/kimi-k3.1-pro",
-          "model_id": "together-ai/kimi-k3.1-pro",
+          "model_key": "llmgateway-providers/reka-ai/kimi-k3.1-pro",
+          "model_id": "reka-ai/kimi-k3.1-pro",
           "input_cost": 2,
           "output_cost": 10,
           "max_input_tokens": 1048576,
@@ -10565,21 +10556,675 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/reka-ai/kimi-k3.1-pro",
-          "model_id": "reka-ai/kimi-k3.1-pro",
-          "input_cost": 2,
-          "output_cost": 10,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 1048576
-        },
-        {
-          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/fireworks/kimi-k3.1-pro",
           "model_id": "fireworks/kimi-k3.1-pro",
           "input_cost": 2,
           "output_cost": 10,
           "max_input_tokens": 1040384,
           "max_output_tokens": 1040384
+        },
+        {
+          "provider": "logits",
+          "model_key": "logits/moonshotai/kimi-k3.1-pro",
+          "model_id": "moonshotai/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "lyceum",
+          "model_key": "lyceum/moonshotai/kimi-k3.1-pro",
+          "model_id": "moonshotai/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 65536
+        },
+        {
+          "provider": "merge-gateway",
+          "model_key": "merge-gateway/moonshot/kimi-k3.1-pro",
+          "model_id": "moonshot/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "modal",
+          "model_key": "modal/moonshotai/Kimi-K3.1-Pro",
+          "model_id": "moonshotai/Kimi-K3.1-Pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "moonshotai",
+          "model_key": "moonshotai/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "nearai",
+          "model_key": "nearai/moonshotai/kimi-k3.1-pro",
+          "model_id": "moonshotai/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "nebius",
+          "model_key": "nebius/moonshotai/Kimi-K3.1-Pro",
+          "model_id": "moonshotai/Kimi-K3.1-Pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "neuralwatt",
+          "model_key": "neuralwatt/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048560,
+          "max_output_tokens": 1048560
+        },
+        {
+          "provider": "novita-ai",
+          "model_key": "novita-ai/moonshotai/kimi-k3.1-pro",
+          "model_id": "moonshotai/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "ofox",
+          "model_key": "ofox/moonshotai/kimi-k3.1-pro",
+          "model_id": "moonshotai/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 11,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "ollama-cloud",
+          "model_key": "ollama-cloud/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "opencode",
+          "model_key": "opencode/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "opencode-go",
+          "model_key": "opencode-go/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "orcarouter",
+          "model_key": "orcarouter/kimi/kimi-k3.1-pro",
+          "model_id": "kimi/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "prime",
+          "model_key": "prime/moonshotai/kimi-k3.1-pro",
+          "model_id": "moonshotai/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "requesty",
+          "model_key": "requesty/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "scx-ai",
+          "model_key": "scx-ai/Kimi-K3.1-Pro",
+          "model_id": "Kimi-K3.1-Pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "synthetic",
+          "model_key": "synthetic/hf:moonshotai/Kimi-K3.1-Pro",
+          "model_id": "hf:moonshotai/Kimi-K3.1-Pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 524288,
+          "max_output_tokens": 65536
+        },
+        {
+          "provider": "teamorouter",
+          "model_key": "teamorouter/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "tencent-tokenhub",
+          "model_key": "tencent-tokenhub/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "togetherai",
+          "model_key": "togetherai/moonshotai/Kimi-K3.1-Pro",
+          "model_id": "moonshotai/Kimi-K3.1-Pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "tokenharbor",
+          "model_key": "tokenharbor/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 128000
+        },
+        {
+          "provider": "vercel",
+          "model_key": "vercel/moonshotai/kimi-k3.1-pro",
+          "model_id": "moonshotai/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 262144
+        },
+        {
+          "provider": "wafer.ai",
+          "model_key": "wafer.ai/Kimi-K3.1-Pro",
+          "model_id": "Kimi-K3.1-Pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "cortecs",
+          "model_key": "cortecs/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2.042,
+          "output_cost": 10.209,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 500000
+        },
+        {
+          "provider": "liquid",
+          "model_key": "liquid/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2.18,
+          "output_cost": 5.46,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "hyper",
+          "model_key": "hyper/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2.2,
+          "output_cost": 11,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 262144
+        },
+        {
+          "provider": "azure",
+          "model_key": "azure/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2.3,
+          "output_cost": 11.5,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 262144
+        },
+        {
+          "provider": "azure-cognitive-services",
+          "model_key": "azure-cognitive-services/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2.3,
+          "output_cost": 11.5,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 262144
+        },
+        {
+          "provider": "302ai",
+          "model_key": "302ai/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2.4,
+          "output_cost": 12,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/morph/kimi-k3.1-pro",
+          "model_id": "morph/kimi-k3.1-pro",
+          "input_cost": 2.5,
+          "output_cost": 14,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "dothoosh",
+          "model_key": "dothoosh/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2.566667,
+          "output_cost": 12.833334,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "nan",
+          "model_key": "nan/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2.808,
+          "output_cost": 14.04,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "berget",
+          "model_key": "berget/moonshotai/Kimi-K3.1-Pro",
+          "model_id": "moonshotai/Kimi-K3.1-Pro",
+          "input_cost": 3.2967,
+          "output_cost": 10.989,
+          "max_input_tokens": 327680,
+          "max_output_tokens": 32768
+        },
+        {
+          "provider": "adzuki",
+          "model_key": "adzuki/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 3.7143,
+          "output_cost": 19.4286,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "kilo",
+          "model_key": "kilo/moonshotai/kimi-k3.1-pro",
+          "model_id": "moonshotai/kimi-k3.1-pro",
+          "input_cost": 4,
+          "output_cost": 20,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 943718
+        },
+        {
+          "provider": "nano-gpt",
+          "model_key": "nano-gpt/TEE/kimi-k3.1-pro",
+          "model_id": "TEE/kimi-k3.1-pro",
+          "input_cost": 4,
+          "output_cost": 20,
+          "max_input_tokens": 262144,
+          "max_output_tokens": 262144
+        },
+        {
+          "provider": "tencent-token-plan-intl",
+          "model_key": "tencent-token-plan-intl/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": null,
+          "output_cost": null,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        }
+      ]
+    },
+    "moonshotai/kimi-k3.1-pro": {
+      "frontier": {
+        "provider": "moonshotai",
+        "providerClass": "creator",
+        "family": "kimi-k",
+        "model_key": "moonshotai/kimi-k3.1-pro",
+        "version": "3.1 / 2026-10-23",
+        "tier": "pro",
+        "release_date": "2026-10-23",
+        "last_updated": "2026-10-23",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "input_cost": 0.000002,
+        "output_cost": 0.00001,
+        "reasoning": true,
+        "tool_call": true,
+        "attachment": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": true,
+        "knowledge": null
+      },
+      "routes": [
+        {
+          "provider": "nvidia",
+          "model_key": "nvidia/moonshotai/kimi-k3.1-pro",
+          "model_id": "moonshotai/kimi-k3.1-pro",
+          "input_cost": 0,
+          "output_cost": 0,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 65536
+        },
+        {
+          "provider": "volcengine-coding-plan",
+          "model_key": "volcengine-coding-plan/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 0,
+          "output_cost": 0,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "engy",
+          "model_key": "engy/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 0.24,
+          "output_cost": 6,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 65536
+        },
+        {
+          "provider": "openrouter",
+          "model_key": "openrouter/moonshotai/kimi-k3.1-pro",
+          "model_id": "moonshotai/kimi-k3.1-pro",
+          "input_cost": 0.253,
+          "output_cost": 8.8,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "jzstoken",
+          "model_key": "jzstoken/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 1.17,
+          "output_cost": 5.84,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "inferris",
+          "model_key": "inferris/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 1.2,
+          "output_cost": 6,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "huggingface",
+          "model_key": "huggingface/moonshotai/Kimi-K3.1-Pro",
+          "model_id": "moonshotai/Kimi-K3.1-Pro",
+          "input_cost": 1.34,
+          "output_cost": 6.7,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "nano-gpt",
+          "model_key": "nano-gpt/moonshotai/kimi-k3.1-pro",
+          "model_id": "moonshotai/kimi-k3.1-pro",
+          "input_cost": 1.4,
+          "output_cost": 7,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "proxystacks",
+          "model_key": "proxystacks/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 1.6,
+          "output_cost": 8,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "abliteratedllm",
+          "model_key": "abliteratedllm/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 1.8,
+          "output_cost": 9,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "primalabs",
+          "model_key": "primalabs/primalabs-ai/Kimi-K3.1-Pro",
+          "model_id": "primalabs-ai/Kimi-K3.1-Pro",
+          "input_cost": 1.8,
+          "output_cost": 9,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "wallaby",
+          "model_key": "wallaby/moonshotai/kimi-k3.1-pro",
+          "model_id": "moonshotai/kimi-k3.1-pro",
+          "input_cost": 1.8,
+          "output_cost": 9,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "deepinfra",
+          "model_key": "deepinfra/moonshotai/Kimi-K3.1-Pro",
+          "model_id": "moonshotai/Kimi-K3.1-Pro",
+          "input_cost": 1.9,
+          "output_cost": 9.5,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 943718
+        },
+        {
+          "provider": "edenai",
+          "model_key": "edenai/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 1.9,
+          "output_cost": 9.5,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway",
+          "model_key": "llmgateway/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 1.9,
+          "output_cost": 9.5,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/scx-ai-gp/kimi-k3.1-pro",
+          "model_id": "scx-ai-gp/kimi-k3.1-pro",
+          "input_cost": 1.9,
+          "output_cost": 9.5,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/canopywave/kimi-k3.1-pro",
+          "model_id": "canopywave/kimi-k3.1-pro",
+          "input_cost": 1.9,
+          "output_cost": 9.5,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 1000000
+        },
+        {
+          "provider": "moonshotai-cn",
+          "model_key": "moonshotai-cn/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 1.9437,
+          "output_cost": 10.1671,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "alibaba-cn",
+          "model_key": "alibaba-cn/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 1.946312,
+          "output_cost": 10.180709,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "tencent-token-plan",
+          "model_key": "tencent-token-plan/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 1.946312,
+          "output_cost": 10.180709,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "aiand",
+          "model_key": "aiand/moonshotai/kimi-k3.1-pro",
+          "model_id": "moonshotai/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 131072
+        },
+        {
+          "provider": "alibaba",
+          "model_key": "alibaba/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "baseten",
+          "model_key": "baseten/moonshotai/Kimi-K3.1-Pro",
+          "model_id": "moonshotai/Kimi-K3.1-Pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "cline-pass",
+          "model_key": "cline-pass/cline-pass/kimi-k3.1-pro",
+          "model_id": "cline-pass/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 943718
+        },
+        {
+          "provider": "cloudflare-ai-gateway",
+          "model_key": "cloudflare-ai-gateway/moonshotai/kimi-k3.1-pro",
+          "model_id": "moonshotai/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "commandcode",
+          "model_key": "commandcode/moonshotai/Kimi-K3.1-Pro",
+          "model_id": "moonshotai/Kimi-K3.1-Pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "crossmodel",
+          "model_key": "crossmodel/moonshot/kimi-k3.1-pro",
+          "model_id": "moonshot/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "digitalocean",
+          "model_key": "digitalocean/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "doubleword",
+          "model_key": "doubleword/moonshotai/Kimi-K3.1-Pro",
+          "model_id": "moonshotai/Kimi-K3.1-Pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "keln",
+          "model_key": "keln/moonshotai/kimi-k3.1-pro",
+          "model_id": "moonshotai/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "kimchi",
+          "model_key": "kimchi/kimi-k3.1-pro",
+          "model_id": "kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 131072
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/moonshot/kimi-k3.1-pro",
+          "model_id": "moonshot/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
         },
         {
           "provider": "llmgateway-providers",
@@ -10592,12 +11237,57 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/moonshot/kimi-k3.1-pro",
-          "model_id": "moonshot/kimi-k3.1-pro",
+          "model_key": "llmgateway-providers/together-ai/kimi-k3.1-pro",
+          "model_id": "together-ai/kimi-k3.1-pro",
           "input_cost": 2,
           "output_cost": 10,
           "max_input_tokens": 1048576,
           "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/alibaba/kimi-k3.1-pro",
+          "model_id": "alibaba/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/inference.net/kimi-k3.1-pro",
+          "model_id": "inference.net/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/reka-ai/kimi-k3.1-pro",
+          "model_id": "reka-ai/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/runware/kimi-k3.1-pro",
+          "model_id": "runware/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 950000,
+          "max_output_tokens": 950000
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/fireworks/kimi-k3.1-pro",
+          "model_id": "fireworks/kimi-k3.1-pro",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 1040384,
+          "max_output_tokens": 1040384
         },
         {
           "provider": "logits",
@@ -11048,8 +11738,176 @@
         },
         {
           "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/moonshot/kimi-k3.1-pro-highspeed",
+          "model_id": "moonshot/kimi-k3.1-pro-highspeed",
+          "input_cost": 4,
+          "output_cost": 20,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/runpod/kimi-k3.1-pro-highspeed",
           "model_id": "runpod/kimi-k3.1-pro-highspeed",
+          "input_cost": 4,
+          "output_cost": 20,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "moonshotai",
+          "model_key": "moonshotai/kimi-k3.1-pro-highspeed",
+          "model_id": "kimi-k3.1-pro-highspeed",
+          "input_cost": 4,
+          "output_cost": 20,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "nano-gpt",
+          "model_key": "nano-gpt/moonshotai/kimi-k3.1-pro-highspeed",
+          "model_id": "moonshotai/kimi-k3.1-pro-highspeed",
+          "input_cost": 4,
+          "output_cost": 20,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "novita-ai",
+          "model_key": "novita-ai/moonshotai/kimi-k3.1-pro-highspeed",
+          "model_id": "moonshotai/kimi-k3.1-pro-highspeed",
+          "input_cost": 4,
+          "output_cost": 20,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "requesty",
+          "model_key": "requesty/kimi-k3.1-pro-highspeed",
+          "model_id": "kimi-k3.1-pro-highspeed",
+          "input_cost": 4,
+          "output_cost": 20,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "tencent-tokenhub",
+          "model_key": "tencent-tokenhub/kimi-k3.1-pro-highspeed",
+          "model_id": "kimi-k3.1-pro-highspeed",
+          "input_cost": 4,
+          "output_cost": 20,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "vercel",
+          "model_key": "vercel/moonshotai/kimi-k3.1-pro-highspeed",
+          "model_id": "moonshotai/kimi-k3.1-pro-highspeed",
+          "input_cost": 4,
+          "output_cost": 20,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        }
+      ]
+    },
+    "moonshotai/kimi-k3.1-pro-highspeed": {
+      "frontier": {
+        "provider": "moonshotai",
+        "providerClass": "creator",
+        "family": "kimi-k-highspeed",
+        "model_key": "moonshotai/kimi-k3.1-pro-highspeed",
+        "version": "3.1 / 2026-10-23",
+        "tier": "pro",
+        "release_date": "2026-10-23",
+        "last_updated": "2026-10-23",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "input_cost": 0.000004,
+        "output_cost": 0.00002,
+        "reasoning": true,
+        "tool_call": true,
+        "attachment": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": true,
+        "knowledge": null
+      },
+      "routes": [
+        {
+          "provider": "wallaby",
+          "model_key": "wallaby/moonshotai/kimi-k3.1-pro-highspeed",
+          "model_id": "moonshotai/kimi-k3.1-pro-highspeed",
+          "input_cost": 3.6,
+          "output_cost": 18,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway",
+          "model_key": "llmgateway/kimi-k3.1-pro-highspeed",
+          "model_id": "kimi-k3.1-pro-highspeed",
+          "input_cost": 3.8,
+          "output_cost": 19,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/scx-ai-gp/kimi-k3.1-pro-highspeed",
+          "model_id": "scx-ai-gp/kimi-k3.1-pro-highspeed",
+          "input_cost": 3.8,
+          "output_cost": 19,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 1000000
+        },
+        {
+          "provider": "moonshotai-cn",
+          "model_key": "moonshotai-cn/kimi-k3.1-pro-highspeed",
+          "model_id": "kimi-k3.1-pro-highspeed",
+          "input_cost": 3.8874,
+          "output_cost": 20.3342,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "alibaba-cn",
+          "model_key": "alibaba-cn/kimi/kimi-k3.1-pro-highspeed",
+          "model_id": "kimi/kimi-k3.1-pro-highspeed",
+          "input_cost": 3.895136,
+          "output_cost": 20.374556,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "cloudflare-ai-gateway",
+          "model_key": "cloudflare-ai-gateway/moonshotai/kimi-k3.1-pro-highspeed",
+          "model_id": "moonshotai/kimi-k3.1-pro-highspeed",
+          "input_cost": 4,
+          "output_cost": 20,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "edenai",
+          "model_key": "edenai/kimi-k3.1-pro-highspeed",
+          "model_id": "kimi-k3.1-pro-highspeed",
+          "input_cost": 4,
+          "output_cost": 20,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "kilo",
+          "model_key": "kilo/moonshotai/kimi-k3.1-pro-highspeed",
+          "model_id": "moonshotai/kimi-k3.1-pro-highspeed",
           "input_cost": 4,
           "output_cost": 20,
           "max_input_tokens": 1048576,
@@ -11059,6 +11917,15 @@
           "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/moonshot/kimi-k3.1-pro-highspeed",
           "model_id": "moonshot/kimi-k3.1-pro-highspeed",
+          "input_cost": 4,
+          "output_cost": 20,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/runpod/kimi-k3.1-pro-highspeed",
+          "model_id": "runpod/kimi-k3.1-pro-highspeed",
           "input_cost": 4,
           "output_cost": 20,
           "max_input_tokens": 1048576,
@@ -11183,7 +12050,7 @@
           "model_key": "openrouter/moonshotai/kimi-k3",
           "model_id": "moonshotai/kimi-k3",
           "input_cost": 0.192,
-          "output_cost": 16,
+          "output_cost": 15.9,
           "max_input_tokens": 1048576,
           "max_output_tokens": 1048576
         },
@@ -11684,8 +12551,8 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/alibaba/kimi-k3",
-          "model_id": "alibaba/kimi-k3",
+          "model_key": "llmgateway-providers/moonshot/kimi-k3",
+          "model_id": "moonshot/kimi-k3",
           "input_cost": 3,
           "output_cost": 15,
           "max_input_tokens": 1048576,
@@ -11693,17 +12560,17 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/together-ai/kimi-k3",
-          "model_id": "together-ai/kimi-k3",
+          "model_key": "llmgateway-providers/aws-bedrock/kimi-k3",
+          "model_id": "aws-bedrock/kimi-k3",
           "input_cost": 3,
           "output_cost": 15,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 1000000
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/runware/kimi-k3",
-          "model_id": "runware/kimi-k3",
+          "model_key": "llmgateway-providers/runpod/kimi-k3",
+          "model_id": "runpod/kimi-k3",
           "input_cost": 3,
           "output_cost": 15,
           "max_input_tokens": 1048576,
@@ -11729,26 +12596,17 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/aws-bedrock/kimi-k3",
-          "model_id": "aws-bedrock/kimi-k3",
+          "model_key": "llmgateway-providers/together-ai/kimi-k3",
+          "model_id": "together-ai/kimi-k3",
           "input_cost": 3,
           "output_cost": 15,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 1048576
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 1000000
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/fireworks/kimi-k3",
-          "model_id": "fireworks/kimi-k3",
-          "input_cost": 3,
-          "output_cost": 15,
-          "max_input_tokens": 1040384,
-          "max_output_tokens": 1040384
-        },
-        {
-          "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/runpod/kimi-k3",
-          "model_id": "runpod/kimi-k3",
+          "model_key": "llmgateway-providers/alibaba/kimi-k3",
+          "model_id": "alibaba/kimi-k3",
           "input_cost": 3,
           "output_cost": 15,
           "max_input_tokens": 1048576,
@@ -11765,12 +12623,1044 @@
         },
         {
           "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/runware/kimi-k3",
+          "model_id": "runware/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/fireworks/kimi-k3",
+          "model_id": "fireworks/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1040384,
+          "max_output_tokens": 1040384
+        },
+        {
+          "provider": "merge-gateway",
+          "model_key": "merge-gateway/moonshot/kimi-k3",
+          "model_id": "moonshot/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "moark",
+          "model_key": "moark/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "modal",
+          "model_key": "modal/moonshotai/Kimi-K3",
+          "model_id": "moonshotai/Kimi-K3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "moonshotai",
+          "model_key": "moonshotai/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "nebius",
+          "model_key": "nebius/moonshotai/Kimi-K3",
+          "model_id": "moonshotai/Kimi-K3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1024000,
+          "max_output_tokens": 8000
+        },
+        {
+          "provider": "neon",
+          "model_key": "neon/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 65536
+        },
+        {
+          "provider": "novita-ai",
+          "model_key": "novita-ai/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "ofox",
+          "model_key": "ofox/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "ollama-cloud",
+          "model_key": "ollama-cloud/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "opencode",
+          "model_key": "opencode/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "opencode-go",
+          "model_key": "opencode-go/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "opper",
+          "model_key": "opper/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "orcarouter",
+          "model_key": "orcarouter/kimi/kimi-k3",
+          "model_id": "kimi/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "perplexity-agent",
+          "model_key": "perplexity-agent/perplexity/kimi-k3",
+          "model_id": "perplexity/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "phala",
+          "model_key": "phala/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "requesty",
+          "model_key": "requesty/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 131072
+        },
+        {
+          "provider": "sandbase",
+          "model_key": "sandbase/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "standardcompute",
+          "model_key": "standardcompute/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 50000
+        },
+        {
+          "provider": "synthorai",
+          "model_key": "synthorai/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "tencent-tokenhub",
+          "model_key": "tencent-tokenhub/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "tensorx",
+          "model_key": "tensorx/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "togetherai",
+          "model_key": "togetherai/moonshotai/Kimi-K3",
+          "model_id": "moonshotai/Kimi-K3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "tokengo",
+          "model_key": "tokengo/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "tokenharbor",
+          "model_key": "tokenharbor/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 128000
+        },
+        {
+          "provider": "vercel",
+          "model_key": "vercel/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 131072
+        },
+        {
+          "provider": "vivgrid",
+          "model_key": "vivgrid/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 128000
+        },
+        {
+          "provider": "watt",
+          "model_key": "watt/Kimi-K3",
+          "model_id": "Kimi-K3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "zenmux",
+          "model_key": "zenmux/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/scx-ai-gp/kimi-k3",
+          "model_id": "scx-ai-gp/kimi-k3",
+          "input_cost": 3.135,
+          "output_cost": 15.675,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "melious",
+          "model_key": "melious/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3.17775,
+          "output_cost": 15.88875,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 1000000
+        },
+        {
+          "provider": "hyper",
+          "model_key": "hyper/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3.2664,
+          "output_cost": 16.332,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 16000
+        },
+        {
+          "provider": "nearai",
+          "model_key": "nearai/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 3.3,
+          "output_cost": 16.5,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "prime",
+          "model_key": "prime/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 3.45,
+          "output_cost": 17.25,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "venice",
+          "model_key": "venice/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3.75,
+          "output_cost": 18.75,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 131072
+        },
+        {
+          "provider": "greenpt",
+          "model_key": "greenpt/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3.762,
+          "output_cost": 18.81,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "dothoosh",
+          "model_key": "dothoosh/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3.850003,
+          "output_cost": 19.250002,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "hostinger-router",
+          "model_key": "hostinger-router/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3.96,
+          "output_cost": 19.8,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "cheapest-token",
+          "model_key": "cheapest-token/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 4,
+          "output_cost": 12,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "adzuki",
+          "model_key": "adzuki/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 5.7143,
+          "output_cost": 28.5714,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "steadyrouter",
+          "model_key": "steadyrouter/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": null,
+          "output_cost": null,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "tencent-token-plan-intl",
+          "model_key": "tencent-token-plan-intl/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": null,
+          "output_cost": null,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        }
+      ]
+    },
+    "moonshotai/kimi-k3": {
+      "frontier": {
+        "provider": "moonshotai",
+        "providerClass": "creator",
+        "family": "kimi-k3",
+        "model_key": "moonshotai/kimi-k3",
+        "version": "2026-07-16",
+        "tier": "base",
+        "release_date": "2026-07-16",
+        "last_updated": "2026-07-16",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "input_cost": 0.000003,
+        "output_cost": 0.000015,
+        "reasoning": true,
+        "tool_call": true,
+        "attachment": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": true,
+        "knowledge": null
+      },
+      "routes": [
+        {
+          "provider": "scnet-token-plan",
+          "model_key": "scnet-token-plan/Kimi-K3",
+          "model_id": "Kimi-K3",
+          "input_cost": 0,
+          "output_cost": 0,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "sensenova",
+          "model_key": "sensenova/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 0,
+          "output_cost": 0,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 65536
+        },
+        {
+          "provider": "volcengine-coding-plan",
+          "model_key": "volcengine-coding-plan/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 0,
+          "output_cost": 0,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 131072
+        },
+        {
+          "provider": "openrouter",
+          "model_key": "openrouter/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 0.192,
+          "output_cost": 15.9,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "huggingface",
+          "model_key": "huggingface/moonshotai/Kimi-K3",
+          "model_id": "moonshotai/Kimi-K3",
+          "input_cost": 0.276,
+          "output_cost": 9.6,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "engy",
+          "model_key": "engy/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 0.4,
+          "output_cost": 8.25,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 65536
+        },
+        {
+          "provider": "nano-gpt",
+          "model_key": "nano-gpt/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 0.45,
+          "output_cost": 9.6,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 943718
+        },
+        {
+          "provider": "aimlapi",
+          "model_key": "aimlapi/moonshot/kimi-k3",
+          "model_id": "moonshot/kimi-k3",
+          "input_cost": 0.6,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "wafer.ai",
+          "model_key": "wafer.ai/Kimi-K3",
+          "model_id": "Kimi-K3",
+          "input_cost": 0.6,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "uplinkswitch",
+          "model_key": "uplinkswitch/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 0.9,
+          "output_cost": 4.5,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "kenari",
+          "model_key": "kenari/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 1.09,
+          "output_cost": 10.86,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "liquid",
+          "model_key": "liquid/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 1.26,
+          "output_cost": 10.2,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "korouter",
+          "model_key": "korouter/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 1.74,
+          "output_cost": 8.7,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "inferris",
+          "model_key": "inferris/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 1.8,
+          "output_cost": 9,
+          "max_input_tokens": 262144,
+          "max_output_tokens": 262144
+        },
+        {
+          "provider": "nano-gpt",
+          "model_key": "nano-gpt/TEE/kimi-k3",
+          "model_id": "TEE/kimi-k3",
+          "input_cost": 1.85,
+          "output_cost": 9.5,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 65535
+        },
+        {
+          "provider": "jzstoken",
+          "model_key": "jzstoken/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 1.95,
+          "output_cost": 9.73,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "ainetcafe",
+          "model_key": "ainetcafe/Kimi-K3",
+          "model_id": "Kimi-K3",
+          "input_cost": 2.1,
+          "output_cost": 10.5,
+          "max_input_tokens": 262144,
+          "max_output_tokens": 32768
+        },
+        {
+          "provider": "cheapaimodel",
+          "model_key": "cheapaimodel/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 2.100153,
+          "output_cost": 10.500765,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "boundless",
+          "model_key": "boundless/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 2.3,
+          "output_cost": 11.4,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "iteracompute",
+          "model_key": "iteracompute/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 2.35,
+          "output_cost": 11.76,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "vancine",
+          "model_key": "vancine/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 2.4,
+          "output_cost": 12,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/morph/kimi-k3",
+          "model_id": "morph/kimi-k3",
+          "input_cost": 2.5,
+          "output_cost": 14,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "wallaby",
+          "model_key": "wallaby/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 2.55,
+          "output_cost": 12.75,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "zenifra",
+          "model_key": "zenifra/zenifra/kimi-k3",
+          "model_id": "zenifra/kimi-k3",
+          "input_cost": 2.6657,
+          "output_cost": 13.3264,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "abliteratedllm",
+          "model_key": "abliteratedllm/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 2.7,
+          "output_cost": 13.5,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway",
+          "model_key": "llmgateway/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 2.7,
+          "output_cost": 13.5,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/canopywave/kimi-k3",
+          "model_id": "canopywave/kimi-k3",
+          "input_cost": 2.7,
+          "output_cost": 13.5,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "siliconflow",
+          "model_key": "siliconflow/moonshotai/Kimi-K3",
+          "model_id": "moonshotai/Kimi-K3",
+          "input_cost": 2.7,
+          "output_cost": 13.5,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 262000
+        },
+        {
+          "provider": "alibaba-cn",
+          "model_key": "alibaba-cn/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 2.827,
+          "output_cost": 14.133,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "scx-ai",
+          "model_key": "scx-ai/Kimi-K3",
+          "model_id": "Kimi-K3",
+          "input_cost": 2.827,
+          "output_cost": 14.133,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "deepinfra",
+          "model_key": "deepinfra/moonshotai/Kimi-K3",
+          "model_id": "moonshotai/Kimi-K3",
+          "input_cost": 2.85,
+          "output_cost": 14.25,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "edenai",
+          "model_key": "edenai/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 2.85,
+          "output_cost": 14.25,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "wally",
+          "model_key": "wally/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 2.925,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 65536
+        },
+        {
+          "provider": "moonshotai-cn",
+          "model_key": "moonshotai-cn/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 2.9879,
+          "output_cost": 14.9395,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "tencent-token-plan",
+          "model_key": "tencent-token-plan/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 2.994326,
+          "output_cost": 14.971631,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "302ai",
+          "model_key": "302ai/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "abacus",
+          "model_key": "abacus/moonshotai/Kimi-K3",
+          "model_id": "moonshotai/Kimi-K3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "aiand",
+          "model_key": "aiand/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 12.5,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 131072
+        },
+        {
+          "provider": "aihubmix",
+          "model_key": "aihubmix/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "alibaba",
+          "model_key": "alibaba/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "alibaba",
+          "model_key": "alibaba/kimi/kimi-k3",
+          "model_id": "kimi/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "arcee",
+          "model_key": "arcee/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "baseten",
+          "model_key": "baseten/moonshotai/Kimi-K3",
+          "model_id": "moonshotai/Kimi-K3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 262144
+        },
+        {
+          "provider": "cline-pass",
+          "model_key": "cline-pass/cline-pass/kimi-k3",
+          "model_id": "cline-pass/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "cloudflare-ai-gateway",
+          "model_key": "cloudflare-ai-gateway/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "commandcode",
+          "model_key": "commandcode/moonshotai/Kimi-K3",
+          "model_id": "moonshotai/Kimi-K3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 1000000
+        },
+        {
+          "provider": "concentrate",
+          "model_key": "concentrate/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 262144
+        },
+        {
+          "provider": "cortecs",
+          "model_key": "cortecs/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 14.999,
+          "max_input_tokens": 1024000,
+          "max_output_tokens": 1024000
+        },
+        {
+          "provider": "crossmodel",
+          "model_key": "crossmodel/moonshot/kimi-k3",
+          "model_id": "moonshot/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "digitalocean",
+          "model_key": "digitalocean/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "doubleword",
+          "model_key": "doubleword/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "empiriolabs",
+          "model_key": "empiriolabs/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 131072
+        },
+        {
+          "provider": "fireworks-ai",
+          "model_key": "fireworks-ai/accounts/fireworks/models/kimi-k3",
+          "model_id": "accounts/fireworks/models/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "frogbot",
+          "model_key": "frogbot/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1040000,
+          "max_output_tokens": 1040000
+        },
+        {
+          "provider": "github-copilot",
+          "model_key": "github-copilot/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "impossibl",
+          "model_key": "impossibl/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "jalapeno",
+          "model_key": "jalapeno/Kimi-K3",
+          "model_id": "Kimi-K3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "kilo",
+          "model_key": "kilo/moonshotai/kimi-k3",
+          "model_id": "moonshotai/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 943718
+        },
+        {
+          "provider": "kimchi",
+          "model_key": "kimchi/kimi-k3",
+          "model_id": "kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 262144,
+          "max_output_tokens": 60000
+        },
+        {
+          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/moonshot/kimi-k3",
           "model_id": "moonshot/kimi-k3",
           "input_cost": 3,
           "output_cost": 15,
           "max_input_tokens": 1048576,
           "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/aws-bedrock/kimi-k3",
+          "model_id": "aws-bedrock/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/runpod/kimi-k3",
+          "model_id": "runpod/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/tencent/kimi-k3",
+          "model_id": "tencent/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/novita/kimi-k3",
+          "model_id": "novita/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/together-ai/kimi-k3",
+          "model_id": "together-ai/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 1000000
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/alibaba/kimi-k3",
+          "model_id": "alibaba/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/baidu/kimi-k3",
+          "model_id": "baidu/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/runware/kimi-k3",
+          "model_id": "runware/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/fireworks/kimi-k3",
+          "model_id": "fireworks/kimi-k3",
+          "input_cost": 3,
+          "output_cost": 15,
+          "max_input_tokens": 1040384,
+          "max_output_tokens": 1040384
         },
         {
           "provider": "merge-gateway",
@@ -12550,6 +14440,47 @@
         }
       ]
     },
+    "morph/morph-qwen4-35b-a3b": {
+      "frontier": {
+        "provider": "morph",
+        "providerClass": "creator",
+        "family": "morph-qwen4-35b-a3b",
+        "model_key": "morph/morph-qwen4-35b-a3b",
+        "version": "2026-12-04",
+        "tier": "base",
+        "release_date": "2026-12-04",
+        "last_updated": "2026-12-04",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 131072,
+        "input_cost": 6e-8,
+        "output_cost": 3.6e-7,
+        "reasoning": true,
+        "tool_call": true,
+        "attachment": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "open_weights": true,
+        "knowledge": null
+      },
+      "routes": [
+        {
+          "provider": "morph",
+          "model_key": "morph/morph-qwen4-35b-a3b",
+          "model_id": "morph-qwen4-35b-a3b",
+          "input_cost": 0.06,
+          "output_cost": 0.36,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 131072
+        }
+      ]
+    },
     "openai/gpt-5.6": {
       "frontier": {
         "provider": "openai",
@@ -12937,15 +14868,6 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/aws-mantle/gpt-6.2-astra",
-          "model_id": "aws-mantle/gpt-6.2-astra",
-          "input_cost": 8,
-          "output_cost": 40,
-          "max_input_tokens": 921600,
-          "max_output_tokens": 128000
-        },
-        {
-          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/openai/gpt-6.2-astra",
           "model_id": "openai/gpt-6.2-astra",
           "input_cost": 8,
@@ -12960,6 +14882,15 @@
           "input_cost": 8,
           "output_cost": 40,
           "max_input_tokens": 1050000,
+          "max_output_tokens": 128000
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/aws-mantle/gpt-6.2-astra",
+          "model_id": "aws-mantle/gpt-6.2-astra",
+          "input_cost": 8,
+          "output_cost": 40,
+          "max_input_tokens": 921600,
           "max_output_tokens": 128000
         },
         {
@@ -13399,15 +15330,6 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/aws-mantle/gpt-6-luna",
-          "model_id": "aws-mantle/gpt-6-luna",
-          "input_cost": 0.1,
-          "output_cost": 0.5,
-          "max_input_tokens": 921600,
-          "max_output_tokens": 128000
-        },
-        {
-          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/openai/gpt-6-luna",
           "model_id": "openai/gpt-6-luna",
           "input_cost": 0.1,
@@ -13422,6 +15344,15 @@
           "input_cost": 0.1,
           "output_cost": 0.5,
           "max_input_tokens": 1050000,
+          "max_output_tokens": 128000
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/aws-mantle/gpt-6-luna",
+          "model_id": "aws-mantle/gpt-6-luna",
+          "input_cost": 0.1,
+          "output_cost": 0.5,
+          "max_input_tokens": 921600,
           "max_output_tokens": 128000
         },
         {
@@ -13792,15 +15723,6 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/aws-mantle/gpt-6.2-sol",
-          "model_id": "aws-mantle/gpt-6.2-sol",
-          "input_cost": 2,
-          "output_cost": 10,
-          "max_input_tokens": 921600,
-          "max_output_tokens": 128000
-        },
-        {
-          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/openai/gpt-6.2-sol",
           "model_id": "openai/gpt-6.2-sol",
           "input_cost": 2,
@@ -13815,6 +15737,15 @@
           "input_cost": 2,
           "output_cost": 10,
           "max_input_tokens": 1050000,
+          "max_output_tokens": 128000
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/aws-mantle/gpt-6.2-sol",
+          "model_id": "aws-mantle/gpt-6.2-sol",
+          "input_cost": 2,
+          "output_cost": 10,
+          "max_input_tokens": 921600,
           "max_output_tokens": 128000
         },
         {
@@ -14191,15 +16122,6 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/aws-mantle/gpt-6.1-terra",
-          "model_id": "aws-mantle/gpt-6.1-terra",
-          "input_cost": 1,
-          "output_cost": 5,
-          "max_input_tokens": 921600,
-          "max_output_tokens": 128000
-        },
-        {
-          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/openai/gpt-6.1-terra",
           "model_id": "openai/gpt-6.1-terra",
           "input_cost": 1,
@@ -14214,6 +16136,15 @@
           "input_cost": 1,
           "output_cost": 5,
           "max_input_tokens": 1050000,
+          "max_output_tokens": 128000
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/aws-mantle/gpt-6.1-terra",
+          "model_id": "aws-mantle/gpt-6.1-terra",
+          "input_cost": 1,
+          "output_cost": 5,
+          "max_input_tokens": 921600,
           "max_output_tokens": 128000
         },
         {
@@ -14557,15 +16488,6 @@
       },
       "routes": [
         {
-          "provider": "tencent-tokenhub",
-          "model_key": "tencent-tokenhub/step-5",
-          "model_id": "step-5",
-          "input_cost": 0.98883,
-          "output_cost": 2.66985,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 65536
-        },
-        {
           "provider": "edenai",
           "model_key": "edenai/step-5",
           "model_id": "step-5",
@@ -14589,6 +16511,33 @@
           "model_id": "stepfun/step-5",
           "input_cost": 1,
           "output_cost": 2.7,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 943718
+        },
+        {
+          "provider": "llmgateway",
+          "model_key": "llmgateway/step-5",
+          "model_id": "step-5",
+          "input_cost": 1,
+          "output_cost": 2.7,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 65536
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/together-ai/step-5",
+          "model_id": "together-ai/step-5",
+          "input_cost": 1,
+          "output_cost": 2.7,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 943718
+        },
+        {
+          "provider": "nano-gpt",
+          "model_key": "nano-gpt/stepfun/step-5",
+          "model_id": "stepfun/step-5",
+          "input_cost": 1,
+          "output_cost": 2.7,
           "max_input_tokens": 1000000,
           "max_output_tokens": 64000
         },
@@ -14607,8 +16556,8 @@
           "model_id": "stepfun/step-5",
           "input_cost": 1,
           "output_cost": 2.7,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 64000
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 65536
         },
         {
           "provider": "stepfun-ai",
@@ -14620,6 +16569,24 @@
           "max_output_tokens": 65536
         },
         {
+          "provider": "tencent-tokenhub",
+          "model_key": "tencent-tokenhub/step-5",
+          "model_id": "step-5",
+          "input_cost": 1,
+          "output_cost": 2.7,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 65536
+        },
+        {
+          "provider": "togetherai",
+          "model_key": "togetherai/stepfun-ai/Step-5",
+          "model_id": "stepfun-ai/Step-5",
+          "input_cost": 1,
+          "output_cost": 2.7,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 65536
+        },
+        {
           "provider": "vercel",
           "model_key": "vercel/stepfun/step-5",
           "model_id": "stepfun/step-5",
@@ -14627,6 +16594,15 @@
           "output_cost": 2.7,
           "max_input_tokens": 1000000,
           "max_output_tokens": 64000
+        },
+        {
+          "provider": "tencent-token-plan",
+          "model_key": "tencent-token-plan/step-5",
+          "model_id": "step-5",
+          "input_cost": 1.048928,
+          "output_cost": 2.996938,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 65536
         },
         {
           "provider": "stepfun",
@@ -14945,15 +16921,6 @@
         "knowledge": "2026-02"
       },
       "routes": [
-        {
-          "provider": "openrouter",
-          "model_key": "openrouter/upstage/solar-mini4",
-          "model_id": "upstage/solar-mini4",
-          "input_cost": 0.05,
-          "output_cost": 0.2,
-          "max_input_tokens": 524288,
-          "max_output_tokens": 131072
-        },
         {
           "provider": "upstage",
           "model_key": "upstage/solar-mini4",
@@ -15512,6 +17479,15 @@
           "max_output_tokens": 131072
         },
         {
+          "provider": "kilo",
+          "model_key": "kilo/xiaomi/mimo-v2.6-flash",
+          "model_id": "xiaomi/mimo-v2.6-flash",
+          "input_cost": 0.1,
+          "output_cost": 0.28,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 131072
+        },
+        {
           "provider": "llmgateway",
           "model_key": "llmgateway/mimo-v2.6-flash",
           "model_id": "mimo-v2.6-flash",
@@ -15576,12 +17552,12 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/deepinfra/mimo-v2.6-flash",
-          "model_id": "deepinfra/mimo-v2.6-flash",
+          "model_key": "llmgateway-providers/tencent/mimo-v2.6-flash",
+          "model_id": "tencent/mimo-v2.6-flash",
           "input_cost": 0.14,
           "output_cost": 0.28,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 65536
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 131072
         },
         {
           "provider": "llmgateway-providers",
@@ -15594,12 +17570,12 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/tencent/mimo-v2.6-flash",
-          "model_id": "tencent/mimo-v2.6-flash",
+          "model_key": "llmgateway-providers/deepinfra/mimo-v2.6-flash",
+          "model_id": "deepinfra/mimo-v2.6-flash",
           "input_cost": 0.14,
           "output_cost": 0.28,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 65536
         },
         {
           "provider": "nano-gpt",
@@ -15773,15 +17749,6 @@
           "max_output_tokens": 131072
         },
         {
-          "provider": "kilo",
-          "model_key": "kilo/xiaomi/mimo-v2.6-flash",
-          "model_id": "xiaomi/mimo-v2.6-flash",
-          "input_cost": 0.25,
-          "output_cost": 0.8,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
           "provider": "tencent-token-plan-intl",
           "model_key": "tencent-token-plan-intl/mimo-v2.6-flash",
           "model_id": "mimo-v2.6-flash",
@@ -15934,12 +17901,12 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/deepinfra/mimo-v2.6-pro",
-          "model_id": "deepinfra/mimo-v2.6-pro",
+          "model_key": "llmgateway-providers/tencent/mimo-v2.6-pro",
+          "model_id": "tencent/mimo-v2.6-pro",
           "input_cost": 0.435,
           "output_cost": 0.87,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 65536
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 131072
         },
         {
           "provider": "llmgateway-providers",
@@ -15952,12 +17919,12 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/tencent/mimo-v2.6-pro",
-          "model_id": "tencent/mimo-v2.6-pro",
+          "model_key": "llmgateway-providers/deepinfra/mimo-v2.6-pro",
+          "model_id": "deepinfra/mimo-v2.6-pro",
           "input_cost": 0.435,
           "output_cost": 0.87,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 65536
         },
         {
           "provider": "nano-gpt",
@@ -16343,298 +18310,12 @@
           "max_output_tokens": 131072
         },
         {
-          "provider": "prime",
-          "model_key": "prime/z-ai/glm-5.4",
-          "model_id": "z-ai/glm-5.4",
-          "input_cost": 1.2,
-          "output_cost": 4,
+          "provider": "alibaba-cn",
+          "model_key": "alibaba-cn/ZHIPU/GLM-5.4",
+          "model_id": "ZHIPU/GLM-5.4",
+          "input_cost": 1.198775,
+          "output_cost": 4.195713,
           "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "vivgrid",
-          "model_key": "vivgrid/glm-5.4",
-          "model_id": "glm-5.4",
-          "input_cost": 1.2,
-          "output_cost": 4.2,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 128000
-        },
-        {
-          "provider": "edenai",
-          "model_key": "edenai/glm-5.4",
-          "model_id": "glm-5.4",
-          "input_cost": 1.3,
-          "output_cost": 4,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "baseten",
-          "model_key": "baseten/zai-org/GLM-5.4",
-          "model_id": "zai-org/GLM-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 262144
-        },
-        {
-          "provider": "concentrate",
-          "model_key": "concentrate/glm-5.4",
-          "model_id": "glm-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "friendli",
-          "model_key": "friendli/zai-org/GLM-5.4",
-          "model_id": "zai-org/GLM-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "keln",
-          "model_key": "keln/zai-org/glm-5.4",
-          "model_id": "zai-org/glm-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "kilo",
-          "model_key": "kilo/z-ai/glm-5.4",
-          "model_id": "z-ai/glm-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 943718
-        },
-        {
-          "provider": "llmgateway",
-          "model_key": "llmgateway/glm-5.4",
-          "model_id": "glm-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/zai/glm-5.4",
-          "model_id": "zai/glm-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/scx-ai-gp/glm-5.4",
-          "model_id": "scx-ai-gp/glm-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/baidu/glm-5.4",
-          "model_id": "baidu/glm-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "merge-gateway",
-          "model_key": "merge-gateway/zai/glm-5.4",
-          "model_id": "zai/glm-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "nano-gpt",
-          "model_key": "nano-gpt/z-ai/glm-5.4",
-          "model_id": "z-ai/glm-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "nebius",
-          "model_key": "nebius/zai-org/GLM-5.4",
-          "model_id": "zai-org/GLM-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "ollama-cloud",
-          "model_key": "ollama-cloud/glm-5.4",
-          "model_id": "glm-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "opencode-go",
-          "model_key": "opencode-go/glm-5.4",
-          "model_id": "glm-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "openrouter",
-          "model_key": "openrouter/z-ai/glm-5.4",
-          "model_id": "z-ai/glm-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "orcarouter",
-          "model_key": "orcarouter/z-ai/glm-5.4",
-          "model_id": "z-ai/glm-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 128000
-        },
-        {
-          "provider": "tencent-tokenhub",
-          "model_key": "tencent-tokenhub/glm-5.4",
-          "model_id": "glm-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "vercel",
-          "model_key": "vercel/zai/glm-5.4",
-          "model_id": "zai/glm-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 262144
-        },
-        {
-          "provider": "zai",
-          "model_key": "zai/glm-5.4",
-          "model_id": "glm-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "cortecs",
-          "model_key": "cortecs/glm-5.4",
-          "model_id": "glm-5.4",
-          "input_cost": 1.61,
-          "output_cost": 5.06,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 128000
-        },
-        {
-          "provider": "tencent-token-plan-intl",
-          "model_key": "tencent-token-plan-intl/glm-5.4",
-          "model_id": "glm-5.4",
-          "input_cost": null,
-          "output_cost": null,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        }
-      ]
-    },
-    "zai/glm-5.4": {
-      "frontier": {
-        "provider": "zai",
-        "providerClass": "creator",
-        "family": "glm",
-        "model_key": "zai/glm-5.4",
-        "version": "5.4 / 2026-11-23",
-        "tier": "base",
-        "release_date": "2026-11-23",
-        "last_updated": "2026-11-23",
-        "max_input_tokens": 1000000,
-        "max_output_tokens": 131072,
-        "input_cost": 0.0000014,
-        "output_cost": 0.0000044,
-        "reasoning": true,
-        "tool_call": true,
-        "attachment": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": false,
-        "knowledge": null
-      },
-      "routes": [
-        {
-          "provider": "volcengine-coding-plan",
-          "model_key": "volcengine-coding-plan/glm-5.4",
-          "model_id": "glm-5.4",
-          "input_cost": 0,
-          "output_cost": 0,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "zai-coding-plan",
-          "model_key": "zai-coding-plan/glm-5.4",
-          "model_id": "glm-5.4",
-          "input_cost": 0,
-          "output_cost": 0,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "zhipuai-coding-plan",
-          "model_key": "zhipuai-coding-plan/glm-5.4",
-          "model_id": "glm-5.4",
-          "input_cost": 0,
-          "output_cost": 0,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "zhipuai",
-          "model_key": "zhipuai/glm-5.4",
-          "model_id": "glm-5.4",
-          "input_cost": 1.19516,
-          "output_cost": 4.18306,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "tencent-token-plan",
-          "model_key": "tencent-token-plan/glm-5.4",
-          "model_id": "glm-5.4",
-          "input_cost": 1.19773,
-          "output_cost": 4.192057,
-          "max_input_tokens": 1000000,
           "max_output_tokens": 131072
         },
         {
@@ -16720,15 +18401,6 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/zai/glm-5.4",
-          "model_id": "zai/glm-5.4",
-          "input_cost": 1.4,
-          "output_cost": 4.4,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/scx-ai-gp/glm-5.4",
           "model_id": "scx-ai-gp/glm-5.4",
           "input_cost": 1.4,
@@ -16743,6 +18415,15 @@
           "input_cost": 1.4,
           "output_cost": 4.4,
           "max_input_tokens": 1048576,
+          "max_output_tokens": 131072
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/zai/glm-5.4",
+          "model_id": "zai/glm-5.4",
+          "input_cost": 1.4,
+          "output_cost": 4.4,
+          "max_input_tokens": 1000000,
           "max_output_tokens": 131072
         },
         {
@@ -16771,6 +18452,15 @@
           "output_cost": 4.4,
           "max_input_tokens": 1048576,
           "max_output_tokens": 131072
+        },
+        {
+          "provider": "ofox",
+          "model_key": "ofox/z-ai/glm-5.4",
+          "model_id": "z-ai/glm-5.4",
+          "input_cost": 1.4,
+          "output_cost": 4.4,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 128000
         },
         {
           "provider": "ollama-cloud",
@@ -16803,6 +18493,15 @@
           "provider": "orcarouter",
           "model_key": "orcarouter/z-ai/glm-5.4",
           "model_id": "z-ai/glm-5.4",
+          "input_cost": 1.4,
+          "output_cost": 4.4,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 128000
+        },
+        {
+          "provider": "requesty",
+          "model_key": "requesty/glm-5.4",
+          "model_id": "glm-5.4",
           "input_cost": 1.4,
           "output_cost": 4.4,
           "max_input_tokens": 1000000,
@@ -17159,21 +18858,21 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/inference.net/glm-5.3-flash",
-          "model_id": "inference.net/glm-5.3-flash",
-          "input_cost": 0.09,
-          "output_cost": 0.28,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 128000
-        },
-        {
-          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/entrim/glm-5.3-flash",
           "model_id": "entrim/glm-5.3-flash",
           "input_cost": 0.09,
           "output_cost": 0.315,
           "max_input_tokens": 1048576,
           "max_output_tokens": 943717
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/inference.net/glm-5.3-flash",
+          "model_id": "inference.net/glm-5.3-flash",
+          "input_cost": 0.09,
+          "output_cost": 0.28,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 128000
         },
         {
           "provider": "proxystacks",
@@ -17437,15 +19136,6 @@
           "max_output_tokens": 131072
         },
         {
-          "provider": "inceptron",
-          "model_key": "inceptron/zai-org/GLM-5.3-Flash",
-          "model_id": "zai-org/GLM-5.3-Flash",
-          "input_cost": 0.14,
-          "output_cost": 0.5,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 1048576
-        },
-        {
           "provider": "adaption",
           "model_key": "adaption/glm-5.3-flash",
           "model_id": "glm-5.3-flash",
@@ -17563,6 +19253,15 @@
           "max_output_tokens": 131072
         },
         {
+          "provider": "inceptron",
+          "model_key": "inceptron/zai-org/GLM-5.3-Flash",
+          "model_id": "zai-org/GLM-5.3-Flash",
+          "input_cost": 0.15,
+          "output_cost": 0.5,
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576
+        },
+        {
           "provider": "keln",
           "model_key": "keln/zai-org/glm-5.3-flash",
           "model_id": "zai-org/glm-5.3-flash",
@@ -17609,21 +19308,12 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/deepinfra/glm-5.3-flash",
-          "model_id": "deepinfra/glm-5.3-flash",
-          "input_cost": 0.15,
-          "output_cost": 0.5,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/canopywave/glm-5.3-flash",
-          "model_id": "canopywave/glm-5.3-flash",
+          "model_key": "llmgateway-providers/tencent/glm-5.3-flash",
+          "model_id": "tencent/glm-5.3-flash",
           "input_cost": 0.15,
           "output_cost": 0.5,
           "max_input_tokens": 1000000,
-          "max_output_tokens": 943717
+          "max_output_tokens": 131072
         },
         {
           "provider": "llmgateway-providers",
@@ -17636,8 +19326,8 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/zai/glm-5.3-flash",
-          "model_id": "zai/glm-5.3-flash",
+          "model_key": "llmgateway-providers/baidu/glm-5.3-flash",
+          "model_id": "baidu/glm-5.3-flash",
           "input_cost": 0.15,
           "output_cost": 0.5,
           "max_input_tokens": 1048576,
@@ -17654,11 +19344,11 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/tencent/glm-5.3-flash",
-          "model_id": "tencent/glm-5.3-flash",
+          "model_key": "llmgateway-providers/zai/glm-5.3-flash",
+          "model_id": "zai/glm-5.3-flash",
           "input_cost": 0.15,
           "output_cost": 0.5,
-          "max_input_tokens": 1000000,
+          "max_input_tokens": 1048576,
           "max_output_tokens": 131072
         },
         {
@@ -17672,8 +19362,17 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/baidu/glm-5.3-flash",
-          "model_id": "baidu/glm-5.3-flash",
+          "model_key": "llmgateway-providers/canopywave/glm-5.3-flash",
+          "model_id": "canopywave/glm-5.3-flash",
+          "input_cost": 0.15,
+          "output_cost": 0.5,
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 943717
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/deepinfra/glm-5.3-flash",
+          "model_id": "deepinfra/glm-5.3-flash",
           "input_cost": 0.15,
           "output_cost": 0.5,
           "max_input_tokens": 1048576,
@@ -18164,15 +19863,6 @@
       },
       "routes": [
         {
-          "provider": "ofox",
-          "model_key": "ofox/z-ai/glm-5.3-flashx",
-          "model_id": "z-ai/glm-5.3-flashx",
-          "input_cost": 0.15,
-          "output_cost": 0.5,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
           "provider": "zhipuai",
           "model_key": "zhipuai/glm-5.3-flashx",
           "model_id": "glm-5.3-flashx",
@@ -18219,20 +19909,20 @@
         },
         {
           "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/zai/glm-5.3-flashx",
-          "model_id": "zai/glm-5.3-flashx",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "llmgateway-providers",
           "model_key": "llmgateway-providers/tencent/glm-5.3-flashx",
           "model_id": "tencent/glm-5.3-flashx",
           "input_cost": 0.37,
           "output_cost": 1.25,
           "max_input_tokens": 1000000,
+          "max_output_tokens": 131072
+        },
+        {
+          "provider": "llmgateway-providers",
+          "model_key": "llmgateway-providers/zai/glm-5.3-flashx",
+          "model_id": "zai/glm-5.3-flashx",
+          "input_cost": 0.37,
+          "output_cost": 1.25,
+          "max_input_tokens": 1048576,
           "max_output_tokens": 131072
         },
         {
@@ -18253,182 +19943,13 @@
           "max_input_tokens": 1048576,
           "max_output_tokens": 131072
         },
-        {
-          "provider": "openrouter",
-          "model_key": "openrouter/z-ai/glm-5.3-flashx",
-          "model_id": "z-ai/glm-5.3-flashx",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "tencent-tokenhub",
-          "model_key": "tencent-tokenhub/glm-5.3-flashx",
-          "model_id": "glm-5.3-flashx",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "tokenharbor",
-          "model_key": "tokenharbor/glm-5.3-flashx",
-          "model_id": "glm-5.3-flashx",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 128000
-        },
-        {
-          "provider": "vercel",
-          "model_key": "vercel/zai/glm-5.3-flashx",
-          "model_id": "zai/glm-5.3-flashx",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "zai",
-          "model_key": "zai/glm-5.3-flashx",
-          "model_id": "glm-5.3-flashx",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "zenmux",
-          "model_key": "zenmux/z-ai/glm-5.3-flashx",
-          "model_id": "z-ai/glm-5.3-flashx",
-          "input_cost": 0.375,
-          "output_cost": 1.25,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 128000
-        }
-      ]
-    },
-    "zai/glm-5.3-flashx": {
-      "frontier": {
-        "provider": "zai",
-        "providerClass": "creator",
-        "family": "glm-flashx",
-        "model_key": "zai/glm-5.3-flashx",
-        "version": "5.3 / 2026-09-18",
-        "tier": "base",
-        "release_date": "2026-09-18",
-        "last_updated": "2026-09-18",
-        "max_input_tokens": 1000000,
-        "max_output_tokens": 131072,
-        "input_cost": 3.7e-7,
-        "output_cost": 0.00000125,
-        "reasoning": true,
-        "tool_call": true,
-        "attachment": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": true,
-        "knowledge": null
-      },
-      "routes": [
         {
           "provider": "ofox",
           "model_key": "ofox/z-ai/glm-5.3-flashx",
           "model_id": "z-ai/glm-5.3-flashx",
-          "input_cost": 0.15,
-          "output_cost": 0.5,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "zhipuai",
-          "model_key": "zhipuai/glm-5.3-flashx",
-          "model_id": "glm-5.3-flashx",
-          "input_cost": 0.29879,
-          "output_cost": 1.04577,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "commandcode",
-          "model_key": "commandcode/z-ai/glm-5.3-flashx",
-          "model_id": "z-ai/glm-5.3-flashx",
           "input_cost": 0.37,
           "output_cost": 1.25,
           "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "edenai",
-          "model_key": "edenai/glm-5.3-flashx",
-          "model_id": "glm-5.3-flashx",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "kilo",
-          "model_key": "kilo/z-ai/glm-5.3-flashx",
-          "model_id": "z-ai/glm-5.3-flashx",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "llmgateway",
-          "model_key": "llmgateway/glm-5.3-flashx",
-          "model_id": "glm-5.3-flashx",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 1000000
-        },
-        {
-          "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/zai/glm-5.3-flashx",
-          "model_id": "zai/glm-5.3-flashx",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "llmgateway-providers",
-          "model_key": "llmgateway-providers/tencent/glm-5.3-flashx",
-          "model_id": "tencent/glm-5.3-flashx",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "merge-gateway",
-          "model_key": "merge-gateway/zai/glm-5.3-flashx",
-          "model_id": "zai/glm-5.3-flashx",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "novita-ai",
-          "model_key": "novita-ai/zai-org/glm-5.3-flashX",
-          "model_id": "zai-org/glm-5.3-flashX",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1048576,
           "max_output_tokens": 131072
         },
         {
@@ -18501,121 +20022,6 @@
         "max_output_tokens": 131072,
         "input_cost": 2.9943e-7,
         "output_cost": 0.00000104801,
-        "reasoning": true,
-        "tool_call": true,
-        "attachment": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "open_weights": false,
-        "knowledge": null
-      },
-      "routes": [
-        {
-          "provider": "zhipuai",
-          "model_key": "zhipuai/glm-5.3-flashx-legal",
-          "model_id": "glm-5.3-flashx-legal",
-          "input_cost": 0.29943,
-          "output_cost": 1.04801,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "concentrate",
-          "model_key": "concentrate/glm-5.3-flashx-legal",
-          "model_id": "glm-5.3-flashx-legal",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "edenai",
-          "model_key": "edenai/glm-5.3-flashx-legal",
-          "model_id": "glm-5.3-flashx-legal",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "kilo",
-          "model_key": "kilo/z-ai/glm-5.3-flashx-legal",
-          "model_id": "z-ai/glm-5.3-flashx-legal",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "nano-gpt",
-          "model_key": "nano-gpt/z-ai/glm-5.3-flashx-legal",
-          "model_id": "z-ai/glm-5.3-flashx-legal",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "openrouter",
-          "model_key": "openrouter/z-ai/glm-5.3-flashx-legal",
-          "model_id": "z-ai/glm-5.3-flashx-legal",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1048576,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "tokenharbor",
-          "model_key": "tokenharbor/glm-5.3-flashx-legal",
-          "model_id": "glm-5.3-flashx-legal",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 128000
-        },
-        {
-          "provider": "vercel",
-          "model_key": "vercel/zai/glm-5.3-flashx-legal",
-          "model_id": "zai/glm-5.3-flashx-legal",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        },
-        {
-          "provider": "zai",
-          "model_key": "zai/glm-5.3-flashx-legal",
-          "model_id": "glm-5.3-flashx-legal",
-          "input_cost": 0.37,
-          "output_cost": 1.25,
-          "max_input_tokens": 1000000,
-          "max_output_tokens": 131072
-        }
-      ]
-    },
-    "zai/glm-5.3-flashx-legal": {
-      "frontier": {
-        "provider": "zai",
-        "providerClass": "creator",
-        "family": "glm-flashx-legal",
-        "model_key": "zai/glm-5.3-flashx-legal",
-        "version": "5.3 / 2026-11-02",
-        "tier": "base",
-        "release_date": "2026-11-02",
-        "last_updated": "2026-11-02",
-        "max_input_tokens": 1000000,
-        "max_output_tokens": 131072,
-        "input_cost": 3.7e-7,
-        "output_cost": 0.00000125,
         "reasoning": true,
         "tool_call": true,
         "attachment": true,

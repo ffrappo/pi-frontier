@@ -336,35 +336,6 @@
   {
     "provider": "alibaba",
     "providerClass": "creator",
-    "family": "qwen-27b",
-    "model_key": "alibaba/qwen3.6-27b",
-    "version": "3.6 / 2026-04-22",
-    "tier": "base",
-    "release_date": "2026-04-22",
-    "last_updated": "2026-04-22",
-    "max_input_tokens": 262144,
-    "max_output_tokens": 65536,
-    "input_cost": 6e-7,
-    "output_cost": 0.0000036000000000000003,
-    "reasoning": true,
-    "tool_call": true,
-    "attachment": true,
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "open_weights": true,
-    "knowledge": null
-  },
-  {
-    "provider": "alibaba",
-    "providerClass": "creator",
     "family": "qwen-omni",
     "model_key": "alibaba/qwen3.8-omni-flash",
     "version": "3.8 / 2026-09-17",
@@ -420,6 +391,35 @@
       ]
     },
     "open_weights": false,
+    "knowledge": null
+  },
+  {
+    "provider": "alibaba",
+    "providerClass": "creator",
+    "family": "qwen4-35b-a3b",
+    "model_key": "alibaba/qwen4-35b-a3b",
+    "version": "2026-12-04",
+    "tier": "base",
+    "release_date": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 262144,
+    "input_cost": 6e-8,
+    "output_cost": 3.6e-7,
+    "reasoning": true,
+    "tool_call": true,
+    "attachment": true,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "open_weights": true,
     "knowledge": null
   },
   {
@@ -570,7 +570,7 @@
     "provider": "cohere",
     "providerClass": "creator",
     "family": "north",
-    "model_key": "cohere/north-mini-code-1.0",
+    "model_key": "cohere/north-mini-code-1-0",
     "version": "1.0 / 2026-06-09",
     "tier": "mini",
     "release_date": "2026-06-09",
@@ -1180,6 +1180,35 @@
   {
     "provider": "moonshotai",
     "providerClass": "creator",
+    "family": "kimi-k",
+    "model_key": "moonshotai/kimi-k3.1-pro",
+    "version": "3.1 / 2026-10-23",
+    "tier": "pro",
+    "release_date": "2026-10-23",
+    "last_updated": "2026-10-23",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "input_cost": 0.000002,
+    "output_cost": 0.00001,
+    "reasoning": true,
+    "tool_call": true,
+    "attachment": true,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "open_weights": true,
+    "knowledge": null
+  },
+  {
+    "provider": "moonshotai",
+    "providerClass": "creator",
     "family": "kimi-k-highspeed",
     "model_key": "moonshotai-cn/kimi-k3.1-pro-highspeed",
     "version": "3.1 / 2026-10-23",
@@ -1209,6 +1238,35 @@
   {
     "provider": "moonshotai",
     "providerClass": "creator",
+    "family": "kimi-k-highspeed",
+    "model_key": "moonshotai/kimi-k3.1-pro-highspeed",
+    "version": "3.1 / 2026-10-23",
+    "tier": "pro",
+    "release_date": "2026-10-23",
+    "last_updated": "2026-10-23",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "input_cost": 0.000004,
+    "output_cost": 0.00002,
+    "reasoning": true,
+    "tool_call": true,
+    "attachment": true,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "open_weights": true,
+    "knowledge": null
+  },
+  {
+    "provider": "moonshotai",
+    "providerClass": "creator",
     "family": "kimi-k3",
     "model_key": "moonshotai-cn/kimi-k3",
     "version": "2026-07-16",
@@ -1219,6 +1277,35 @@
     "max_output_tokens": 1048576,
     "input_cost": 0.0000029879,
     "output_cost": 0.0000149395,
+    "reasoning": true,
+    "tool_call": true,
+    "attachment": true,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "open_weights": true,
+    "knowledge": null
+  },
+  {
+    "provider": "moonshotai",
+    "providerClass": "creator",
+    "family": "kimi-k3",
+    "model_key": "moonshotai/kimi-k3",
+    "version": "2026-07-16",
+    "tier": "base",
+    "release_date": "2026-07-16",
+    "last_updated": "2026-07-16",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "input_cost": 0.000003,
+    "output_cost": 0.000015,
     "reasoning": true,
     "tool_call": true,
     "attachment": true,
@@ -1497,6 +1584,34 @@
     "max_output_tokens": 1048576,
     "input_cost": 0.0000025,
     "output_cost": 0.000014,
+    "reasoning": true,
+    "tool_call": true,
+    "attachment": true,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "open_weights": true,
+    "knowledge": null
+  },
+  {
+    "provider": "morph",
+    "providerClass": "creator",
+    "family": "morph-qwen4-35b-a3b",
+    "model_key": "morph/morph-qwen4-35b-a3b",
+    "version": "2026-12-04",
+    "tier": "base",
+    "release_date": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "input_cost": 6e-8,
+    "output_cost": 3.6e-7,
     "reasoning": true,
     "tool_call": true,
     "attachment": true,
@@ -2259,36 +2374,6 @@
     "provider": "zai",
     "providerClass": "creator",
     "family": "glm",
-    "model_key": "zai/glm-5.4",
-    "version": "5.4 / 2026-11-23",
-    "tier": "base",
-    "release_date": "2026-11-23",
-    "last_updated": "2026-11-23",
-    "max_input_tokens": 1000000,
-    "max_output_tokens": 131072,
-    "input_cost": 0.0000014,
-    "output_cost": 0.0000044,
-    "reasoning": true,
-    "tool_call": true,
-    "attachment": true,
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "open_weights": false,
-    "knowledge": null
-  },
-  {
-    "provider": "zai",
-    "providerClass": "creator",
-    "family": "glm",
     "model_key": "zhipuai/glm-5.3-flash",
     "version": "5.3 / 2026-08-26",
     "tier": "flash",
@@ -2348,36 +2433,6 @@
   {
     "provider": "zai",
     "providerClass": "creator",
-    "family": "glm-flashx",
-    "model_key": "zai/glm-5.3-flashx",
-    "version": "5.3 / 2026-09-18",
-    "tier": "base",
-    "release_date": "2026-09-18",
-    "last_updated": "2026-09-18",
-    "max_input_tokens": 1000000,
-    "max_output_tokens": 131072,
-    "input_cost": 3.7e-7,
-    "output_cost": 0.00000125,
-    "reasoning": true,
-    "tool_call": true,
-    "attachment": true,
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "open_weights": true,
-    "knowledge": null
-  },
-  {
-    "provider": "zai",
-    "providerClass": "creator",
     "family": "glm-flashx-legal",
     "model_key": "zhipuai/glm-5.3-flashx-legal",
     "version": "5.3 / 2026-11-02",
@@ -2388,36 +2443,6 @@
     "max_output_tokens": 131072,
     "input_cost": 2.9943e-7,
     "output_cost": 0.00000104801,
-    "reasoning": true,
-    "tool_call": true,
-    "attachment": true,
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "open_weights": false,
-    "knowledge": null
-  },
-  {
-    "provider": "zai",
-    "providerClass": "creator",
-    "family": "glm-flashx-legal",
-    "model_key": "zai/glm-5.3-flashx-legal",
-    "version": "5.3 / 2026-11-02",
-    "tier": "base",
-    "release_date": "2026-11-02",
-    "last_updated": "2026-11-02",
-    "max_input_tokens": 1000000,
-    "max_output_tokens": 131072,
-    "input_cost": 3.7e-7,
-    "output_cost": 0.00000125,
     "reasoning": true,
     "tool_call": true,
     "attachment": true,
