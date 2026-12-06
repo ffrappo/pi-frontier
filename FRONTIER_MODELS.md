@@ -1,8 +1,8 @@
 # Frontier Models
 
-Generated: 2026-12-05
+Generated: 2026-12-06
 Source: models.dev
-86 frontier models across 17 providers (scope: creators).
+91 frontier models across 17 providers (scope: creators).
 
 Costs are per 1M tokens. Context is the token limit (input → output).
 
@@ -11,6 +11,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
 | `alibaba/qwen4-35b-a3b` | base | 2026-12-04 | 1000K → 262K | $0.06 | $0.36 |
+| `alibaba/glm-5.4` | base | 2026-11-23 | 1049K → 131K | $1.40 | $4.40 |
 | `alibaba/qwen4-max` | base | 2026-11-16 | 1000K → 262K | $1.50 | $4.50 |
 | `alibaba/kimi-k3.1-pro` | pro | 2026-10-23 | 1049K → 1049K | $2.00 | $10.00 |
 | `alibaba/kimi-k3.1-pro-prime` | pro | 2026-10-23 | 1049K → 1049K | $4.00 | $20.00 |
@@ -19,7 +20,6 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | `alibaba/macaron-v1.1-venti-pro` | pro | 2026-09-22 | 1049K → 131K | $2.00 | $10.00 |
 | `alibaba/qwen3.8-omni-flash` | flash | 2026-09-17 | 1000K → 131K | $0.15 | $0.47 |
 | `alibaba/qwen3.8-flash` | flash | 2026-08-26 | 1000K → 131K | $0.15 | $0.47 |
-| `alibaba/GLM-5.3` | base | 2026-08-14 | 1000K → 131K | $1.40 | $4.40 |
 | `alibaba/glm-5.3-prime` | base | 2026-08-14 | 1000K → 131K | $2.80 | $8.80 |
 | `alibaba/qwen3.8-max` | base | 2026-08-03 | 1000K → 131K | $2.00 | $6.00 |
 | `alibaba/deepseek-v4-flash-0731` | flash | 2026-07-31 | 1000K → 393K | $0.44 | $1.32 |
@@ -40,7 +40,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
 | `cohere/north-small-translate-1.0` | lite | 2026-09-09 | 33K → 16K | $0.00 | $0.00 |
-| `cohere/north-mini-code-1-0` | mini | 2026-06-09 | 256K → 64K | $0.00 | $0.00 |
+| `cohere/north-mini-code-1.0` | mini | 2026-06-09 | 256K → 64K | $0.00 | $0.00 |
 | `cohere/command-a-plus-05-2026` | base | 2026-05-20 | 128K → 64K | $0.00 | $0.00 |
 
 ## deepseek
@@ -75,7 +75,9 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
 | `minimax-cn/MiniMax-M4` | base | 2026-12-03 | 1000K → 262K | $0.75 | $3.00 |
+| `minimax/MiniMax-M4` | base | 2026-12-03 | 1000K → 262K | $0.80 | $3.10 |
 | `minimax-cn/MiniMax-M3.1-Flash` | flash | 2026-10-19 | 1000K → 524K | $0.15 | $0.60 |
+| `minimax/MiniMax-M3.1-Flash` | flash | 2026-10-19 | 1000K → 524K | $0.15 | $0.60 |
 
 ## mistral
 
@@ -172,7 +174,10 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
+| `zai/glm-5.4` | base | 2026-11-23 | 1000K → 131K | $1.40 | $4.40 |
 | `zhipuai/glm-5.4` | base | 2026-11-23 | 1000K → 131K | $1.20 | $4.18 |
+| `zai/glm-5.3-flashx-legal` | base | 2026-11-02 | 1000K → 131K | $0.37 | $1.25 |
 | `zhipuai/glm-5.3-flashx-legal` | base | 2026-11-02 | 1000K → 131K | $0.30 | $1.05 |
+| `zai/glm-5.3-flashx` | base | 2026-09-18 | 1000K → 131K | $0.37 | $1.25 |
 | `zhipuai/glm-5.3-flashx` | base | 2026-09-18 | 1000K → 131K | $0.30 | $1.05 |
 | `zhipuai/glm-5.3-flash` | flash | 2026-08-26 | 1000K → 131K | $0.12 | $0.42 |
