@@ -1,8 +1,8 @@
 # Frontier Models
 
-Generated: 2026-12-06
+Generated: 2026-12-07
 Source: models.dev
-91 frontier models across 17 providers (scope: creators).
+88 frontier models across 17 providers (scope: creators).
 
 Costs are per 1M tokens. Context is the token limit (input → output).
 
@@ -12,7 +12,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 |---|---|---|---|---|---|
 | `alibaba/qwen4-35b-a3b` | base | 2026-12-04 | 1000K → 262K | $0.06 | $0.36 |
 | `alibaba/glm-5.4` | base | 2026-11-23 | 1049K → 131K | $1.40 | $4.40 |
-| `alibaba/qwen4-max` | base | 2026-11-16 | 1000K → 262K | $1.50 | $4.50 |
+| `alibaba/qwen4-max` | base | 2026-11-16 | 1000K → 262K | $1.41 | $4.24 |
 | `alibaba/kimi-k3.1-pro` | pro | 2026-10-23 | 1049K → 1049K | $2.00 | $10.00 |
 | `alibaba/kimi-k3.1-pro-prime` | pro | 2026-10-23 | 1049K → 1049K | $4.00 | $20.00 |
 | `alibaba/macaron-v1.1-coding-venti` | base | 2026-09-22 | 1049K → 131K | $1.19 | $3.74 |
@@ -174,10 +174,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
-| `zai/glm-5.4` | base | 2026-11-23 | 1000K → 131K | $1.40 | $4.40 |
 | `zhipuai/glm-5.4` | base | 2026-11-23 | 1000K → 131K | $1.20 | $4.18 |
-| `zai/glm-5.3-flashx-legal` | base | 2026-11-02 | 1000K → 131K | $0.37 | $1.25 |
 | `zhipuai/glm-5.3-flashx-legal` | base | 2026-11-02 | 1000K → 131K | $0.30 | $1.05 |
-| `zai/glm-5.3-flashx` | base | 2026-09-18 | 1000K → 131K | $0.37 | $1.25 |
 | `zhipuai/glm-5.3-flashx` | base | 2026-09-18 | 1000K → 131K | $0.30 | $1.05 |
 | `zhipuai/glm-5.3-flash` | flash | 2026-08-26 | 1000K → 131K | $0.12 | $0.42 |
