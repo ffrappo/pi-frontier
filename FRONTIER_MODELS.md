@@ -1,8 +1,8 @@
 # Frontier Models
 
-Generated: 2026-12-11
+Generated: 2026-12-12
 Source: models.dev
-90 frontier models across 17 providers (scope: creators).
+88 frontier models across 17 providers (scope: creators).
 
 Costs are per 1M tokens. Context is the token limit (input → output).
 
@@ -75,7 +75,9 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
 | `minimax-cn/MiniMax-M4` | base | 2026-12-03 | 1000K → 262K | $0.75 | $3.00 |
+| `minimax/MiniMax-M4` | base | 2026-12-03 | 1000K → 262K | $0.80 | $3.10 |
 | `minimax-cn/MiniMax-M3.1-Flash` | flash | 2026-10-19 | 1000K → 524K | $0.15 | $0.60 |
+| `minimax/MiniMax-M3.1-Flash` | flash | 2026-10-19 | 1000K → 524K | $0.15 | $0.60 |
 
 ## mistral
 
@@ -92,10 +94,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 |---|---|---|---|---|---|
 | `moonshotai-cn/kimi-k3.1-pro` | pro | 2026-10-23 | 1049K → 1049K | $1.94 | $10.17 |
 | `moonshotai-cn/kimi-k3.1-pro-highspeed` | pro | 2026-10-23 | 1049K → 1049K | $3.89 | $20.33 |
-| `moonshotai/kimi-k3.1-pro` | pro | 2026-10-23 | 1049K → 1049K | $2.00 | $10.00 |
-| `moonshotai/kimi-k3.1-pro-highspeed` | pro | 2026-10-23 | 1049K → 1049K | $4.00 | $20.00 |
 | `moonshotai-cn/kimi-k3` | base | 2026-07-16 | 1049K → 1049K | $2.99 | $14.94 |
-| `moonshotai/kimi-k3` | base | 2026-07-16 | 1049K → 1049K | $3.00 | $15.00 |
 
 ## morph
 
@@ -117,8 +116,10 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
+| `openai/gpt-6-luna-healthcare` | base | 2026-12-11 | 1050K → 128K | $0.10 | $0.50 |
+| `openai/gpt-6.1-terra-healthcare` | base | 2026-12-11 | 1050K → 128K | $1.00 | $5.00 |
 | `openai/gpt-6.3-astra` | base | 2026-12-11 | 1050K → 128K | $8.00 | $40.00 |
-| `openai/gpt-6.2-astra-healthcare` | base | 2026-11-24 | 1050K → 128K | $8.00 | $40.00 |
+| `openai/gpt-6.3-astra-healthcare` | base | 2026-12-11 | 1050K → 128K | $8.00 | $40.00 |
 | `openai/gpt-6.2-sol-healthcare` | base | 2026-11-24 | 1050K → 128K | $2.00 | $10.00 |
 | `openai/gpt-6.2-sol` | base | 2026-11-17 | 1050K → 128K | $2.00 | $10.00 |
 | `openai/gpt-6.1-terra` | base | 2026-10-26 | 1050K → 128K | $1.00 | $5.00 |
@@ -173,10 +174,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
-| `zai/glm-5.4` | base | 2026-11-23 | 1000K → 131K | $1.40 | $4.40 |
 | `zhipuai/glm-5.4` | base | 2026-11-23 | 1000K → 131K | $1.20 | $4.18 |
-| `zai/glm-5.3-flashx-legal` | base | 2026-11-02 | 1000K → 131K | $0.37 | $1.25 |
 | `zhipuai/glm-5.3-flashx-legal` | base | 2026-11-02 | 1000K → 131K | $0.30 | $1.05 |
-| `zai/glm-5.3-flashx` | base | 2026-09-18 | 1000K → 131K | $0.37 | $1.25 |
 | `zhipuai/glm-5.3-flashx` | base | 2026-09-18 | 1000K → 131K | $0.30 | $1.05 |
 | `zhipuai/glm-5.3-flash` | flash | 2026-08-26 | 1000K → 131K | $0.12 | $0.42 |
