@@ -1,8 +1,8 @@
 # Frontier Models
 
-Generated: 2026-12-13
+Generated: 2026-12-14
 Source: models.dev
-94 frontier models across 17 providers (scope: creators).
+91 frontier models across 17 providers (scope: creators).
 
 Costs are per 1M tokens. Context is the token limit (input → output).
 
@@ -40,14 +40,14 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
 | `cohere/north-small-translate-1.0` | lite | 2026-09-09 | 33K → 16K | $0.00 | $0.00 |
-| `cohere/north-mini-code-1-0` | mini | 2026-06-09 | 256K → 64K | $0.00 | $0.00 |
+| `cohere/north-mini-code-1.0` | mini | 2026-06-09 | 256K → 64K | $0.00 | $0.00 |
 | `cohere/command-a-plus-05-2026` | base | 2026-05-20 | 128K → 64K | $0.00 | $0.00 |
 
 ## deepseek
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
-| `deepseek/deepseek-flash` | flash | 2026-10-17 | 1049K → 393K | $0.15 | $0.60 |
+| `deepseek/deepseek-flash` | flash | 2026-12-14 | 1049K → 393K | $0.15 | $0.60 |
 | `deepseek/deepseek-v4-pro` | pro | 2026-08-13 | 1049K → 393K | $0.66 | $1.98 |
 
 ## google
@@ -74,10 +74,10 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
+| `minimax-cn/DeepSeek-Flash` | flash | 2026-12-14 | 1000K → 393K | $0.15 | $0.60 |
+| `minimax-cn/MiniMax-M4-Highspeed` | base | 2026-12-14 | 1000K → 262K | $1.50 | $5.99 |
 | `minimax-cn/MiniMax-M4` | base | 2026-12-03 | 1000K → 262K | $0.75 | $3.00 |
-| `minimax/MiniMax-M4` | base | 2026-12-03 | 1000K → 262K | $0.80 | $3.10 |
 | `minimax-cn/MiniMax-M3.1-Flash` | flash | 2026-10-19 | 1000K → 524K | $0.15 | $0.60 |
-| `minimax/MiniMax-M3.1-Flash` | flash | 2026-10-19 | 1000K → 524K | $0.15 | $0.60 |
 
 ## mistral
 
@@ -177,10 +177,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
-| `zai/glm-5.4` | base | 2026-11-23 | 1000K → 131K | $1.40 | $4.40 |
 | `zhipuai/glm-5.4` | base | 2026-11-23 | 1000K → 131K | $1.20 | $4.18 |
-| `zai/glm-5.3-flashx-legal` | base | 2026-11-02 | 1000K → 131K | $0.37 | $1.25 |
 | `zhipuai/glm-5.3-flashx-legal` | base | 2026-11-02 | 1000K → 131K | $0.30 | $1.05 |
-| `zai/glm-5.3-flashx` | base | 2026-09-18 | 1000K → 131K | $0.37 | $1.25 |
 | `zhipuai/glm-5.3-flashx` | base | 2026-09-18 | 1000K → 131K | $0.30 | $1.05 |
 | `zhipuai/glm-5.3-flash` | flash | 2026-08-26 | 1000K → 131K | $0.12 | $0.42 |
