@@ -3,21 +3,22 @@
     "provider": "alibaba",
     "providerClass": "creator",
     "family": "deepseek",
-    "model_key": "alibaba/deepseek-v4-flash-0731",
-    "version": "4 / mmdd:0731",
+    "model_key": "alibaba/deepseek-v4.1-flash-1214",
+    "version": "4.1 / mmdd:1214",
     "tier": "flash",
-    "release_date": "2026-07-31",
-    "last_updated": "2026-07-31",
+    "release_date": "2026-12-14",
+    "last_updated": "2026-12-14",
     "max_input_tokens": 1000000,
     "max_output_tokens": 393216,
-    "input_cost": 4.4e-7,
-    "output_cost": 0.00000132,
+    "input_cost": 3e-7,
+    "output_cost": 0.0000012,
     "reasoning": true,
     "tool_call": true,
-    "attachment": false,
+    "attachment": true,
     "modalities": {
       "input": [
-        "text"
+        "text",
+        "image"
       ],
       "output": [
         "text"
@@ -52,6 +53,33 @@
       ]
     },
     "open_weights": false,
+    "knowledge": null
+  },
+  {
+    "provider": "alibaba",
+    "providerClass": "creator",
+    "family": "glm",
+    "model_key": "alibaba/glm-5.2-fast-preview",
+    "version": "5.2 / 2026-06-16",
+    "tier": "fast",
+    "release_date": "2026-06-16",
+    "last_updated": "2026-06-16",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 131072,
+    "input_cost": 0.0000028,
+    "output_cost": 0.0000088,
+    "reasoning": true,
+    "tool_call": true,
+    "attachment": false,
+    "modalities": {
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "open_weights": true,
     "knowledge": null
   },
   {
@@ -571,7 +599,7 @@
     "provider": "cohere",
     "providerClass": "creator",
     "family": "north",
-    "model_key": "cohere/north-mini-code-1.0",
+    "model_key": "cohere/north-mini-code-1-0",
     "version": "1.0 / 2026-06-09",
     "tier": "mini",
     "release_date": "2026-06-09",
@@ -1009,6 +1037,34 @@
   {
     "provider": "minimax",
     "providerClass": "creator",
+    "family": "deepseek",
+    "model_key": "minimax/DeepSeek-Flash",
+    "version": "2026-12-14",
+    "tier": "flash",
+    "release_date": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 393216,
+    "input_cost": 1.5e-7,
+    "output_cost": 6e-7,
+    "reasoning": true,
+    "tool_call": true,
+    "attachment": true,
+    "modalities": {
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "open_weights": true,
+    "knowledge": "2025-05"
+  },
+  {
+    "provider": "minimax",
+    "providerClass": "creator",
     "family": "minimax-m",
     "model_key": "minimax-cn/MiniMax-M3.1-Flash",
     "version": "3.1 / 2026-10-19",
@@ -1019,6 +1075,35 @@
     "max_output_tokens": 524288,
     "input_cost": 1.494e-7,
     "output_cost": 5.976e-7,
+    "reasoning": true,
+    "tool_call": true,
+    "attachment": true,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "open_weights": true,
+    "knowledge": null
+  },
+  {
+    "provider": "minimax",
+    "providerClass": "creator",
+    "family": "minimax-m",
+    "model_key": "minimax/MiniMax-M3.1-Flash",
+    "version": "3.1 / 2026-10-19",
+    "tier": "flash",
+    "release_date": "2026-10-19",
+    "last_updated": "2026-10-19",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 524288,
+    "input_cost": 1.5e-7,
+    "output_cost": 6e-7,
     "reasoning": true,
     "tool_call": true,
     "attachment": true,
@@ -1067,6 +1152,35 @@
   {
     "provider": "minimax",
     "providerClass": "creator",
+    "family": "minimax-m4",
+    "model_key": "minimax/MiniMax-M4",
+    "version": "2026-12-03",
+    "tier": "base",
+    "release_date": "2026-12-03",
+    "last_updated": "2026-12-03",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 262144,
+    "input_cost": 8.000000000000001e-7,
+    "output_cost": 0.0000031,
+    "reasoning": true,
+    "tool_call": true,
+    "attachment": true,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "open_weights": false,
+    "knowledge": null
+  },
+  {
+    "provider": "minimax",
+    "providerClass": "creator",
     "family": "minimax-m4-highspeed",
     "model_key": "minimax-cn/MiniMax-M4-Highspeed",
     "version": "2026-12-14",
@@ -1077,6 +1191,35 @@
     "max_output_tokens": 262144,
     "input_cost": 0.0000014981,
     "output_cost": 0.0000059925,
+    "reasoning": true,
+    "tool_call": true,
+    "attachment": true,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "open_weights": false,
+    "knowledge": null
+  },
+  {
+    "provider": "minimax",
+    "providerClass": "creator",
+    "family": "minimax-m4-highspeed",
+    "model_key": "minimax/MiniMax-M4-Highspeed",
+    "version": "2026-12-14",
+    "tier": "base",
+    "release_date": "2026-12-14",
+    "last_updated": "2026-12-14",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 262144,
+    "input_cost": 0.0000016000000000000001,
+    "output_cost": 0.0000062,
     "reasoning": true,
     "tool_call": true,
     "attachment": true,
@@ -1239,35 +1382,6 @@
   {
     "provider": "moonshotai",
     "providerClass": "creator",
-    "family": "kimi-k",
-    "model_key": "moonshotai/kimi-k3.1-pro",
-    "version": "3.1 / 2026-10-23",
-    "tier": "pro",
-    "release_date": "2026-10-23",
-    "last_updated": "2026-10-23",
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576,
-    "input_cost": 0.000002,
-    "output_cost": 0.00001,
-    "reasoning": true,
-    "tool_call": true,
-    "attachment": true,
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "open_weights": true,
-    "knowledge": null
-  },
-  {
-    "provider": "moonshotai",
-    "providerClass": "creator",
     "family": "kimi-k-highspeed",
     "model_key": "moonshotai-cn/kimi-k3.1-pro-highspeed",
     "version": "3.1 / 2026-10-23",
@@ -1297,35 +1411,6 @@
   {
     "provider": "moonshotai",
     "providerClass": "creator",
-    "family": "kimi-k-highspeed",
-    "model_key": "moonshotai/kimi-k3.1-pro-highspeed",
-    "version": "3.1 / 2026-10-23",
-    "tier": "pro",
-    "release_date": "2026-10-23",
-    "last_updated": "2026-10-23",
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576,
-    "input_cost": 0.000004,
-    "output_cost": 0.00002,
-    "reasoning": true,
-    "tool_call": true,
-    "attachment": true,
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "open_weights": true,
-    "knowledge": null
-  },
-  {
-    "provider": "moonshotai",
-    "providerClass": "creator",
     "family": "kimi-k3",
     "model_key": "moonshotai-cn/kimi-k3",
     "version": "2026-07-16",
@@ -1336,35 +1421,6 @@
     "max_output_tokens": 1048576,
     "input_cost": 0.0000029879,
     "output_cost": 0.0000149395,
-    "reasoning": true,
-    "tool_call": true,
-    "attachment": true,
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "open_weights": true,
-    "knowledge": null
-  },
-  {
-    "provider": "moonshotai",
-    "providerClass": "creator",
-    "family": "kimi-k3",
-    "model_key": "moonshotai/kimi-k3",
-    "version": "2026-07-16",
-    "tier": "base",
-    "release_date": "2026-07-16",
-    "last_updated": "2026-07-16",
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576,
-    "input_cost": 0.000003,
-    "output_cost": 0.000015,
     "reasoning": true,
     "tool_call": true,
     "attachment": true,
@@ -1413,11 +1469,11 @@
     "provider": "morph",
     "providerClass": "creator",
     "family": "morph-dsv41flash",
-    "model_key": "morph/morph-dsv41flash-1017",
-    "version": "mmdd:1017",
+    "model_key": "morph/morph-dsv41flash-1214",
+    "version": "mmdd:1214",
     "tier": "base",
-    "release_date": "2026-10-17",
-    "last_updated": "2026-10-17",
+    "release_date": "2026-12-14",
+    "last_updated": "2026-12-14",
     "max_input_tokens": 1048576,
     "max_output_tokens": 1048576,
     "input_cost": 1.2e-7,

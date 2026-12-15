@@ -1,8 +1,8 @@
 # Frontier Models
 
-Generated: 2026-12-14
+Generated: 2026-12-15
 Source: models.dev
-91 frontier models across 17 providers (scope: creators).
+93 frontier models across 17 providers (scope: creators).
 
 Costs are per 1M tokens. Context is the token limit (input → output).
 
@@ -10,6 +10,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
+| `alibaba/deepseek-v4.1-flash-1214` | flash | 2026-12-14 | 1000K → 393K | $0.30 | $1.20 |
 | `alibaba/qwen4-35b-a3b` | base | 2026-12-04 | 1000K → 262K | $0.06 | $0.36 |
 | `alibaba/glm-5.4` | base | 2026-11-23 | 1049K → 131K | $1.40 | $4.40 |
 | `alibaba/qwen4-max` | base | 2026-11-16 | 1000K → 262K | $1.41 | $4.24 |
@@ -22,9 +23,9 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | `alibaba/qwen3.8-flash` | flash | 2026-08-26 | 1000K → 131K | $0.11 | $0.38 |
 | `alibaba/glm-5.3-prime` | base | 2026-08-14 | 1000K → 131K | $2.80 | $8.80 |
 | `alibaba/qwen3.8-max` | base | 2026-08-03 | 1000K → 131K | $2.00 | $6.00 |
-| `alibaba/deepseek-v4-flash-0731` | flash | 2026-07-31 | 1000K → 393K | $0.44 | $1.32 |
 | `alibaba/macaron-v1-tall` | base | 2026-07-21 | 262K → 66K | $0.45 | $2.60 |
 | `alibaba/kimi-k3` | base | 2026-07-16 | 1049K → 1049K | $3.00 | $15.00 |
+| `alibaba/glm-5.2-fast-preview` | fast | 2026-06-16 | 1000K → 131K | $2.80 | $8.80 |
 
 ## anthropic
 
@@ -40,7 +41,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
 | `cohere/north-small-translate-1.0` | lite | 2026-09-09 | 33K → 16K | $0.00 | $0.00 |
-| `cohere/north-mini-code-1.0` | mini | 2026-06-09 | 256K → 64K | $0.00 | $0.00 |
+| `cohere/north-mini-code-1-0` | mini | 2026-06-09 | 256K → 64K | $0.00 | $0.00 |
 | `cohere/command-a-plus-05-2026` | base | 2026-05-20 | 128K → 64K | $0.00 | $0.00 |
 
 ## deepseek
@@ -76,8 +77,12 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 |---|---|---|---|---|---|
 | `minimax-cn/DeepSeek-Flash` | flash | 2026-12-14 | 1000K → 393K | $0.15 | $0.60 |
 | `minimax-cn/MiniMax-M4-Highspeed` | base | 2026-12-14 | 1000K → 262K | $1.50 | $5.99 |
+| `minimax/DeepSeek-Flash` | flash | 2026-12-14 | 1000K → 393K | $0.15 | $0.60 |
+| `minimax/MiniMax-M4-Highspeed` | base | 2026-12-14 | 1000K → 262K | $1.60 | $6.20 |
 | `minimax-cn/MiniMax-M4` | base | 2026-12-03 | 1000K → 262K | $0.75 | $3.00 |
+| `minimax/MiniMax-M4` | base | 2026-12-03 | 1000K → 262K | $0.80 | $3.10 |
 | `minimax-cn/MiniMax-M3.1-Flash` | flash | 2026-10-19 | 1000K → 524K | $0.15 | $0.60 |
+| `minimax/MiniMax-M3.1-Flash` | flash | 2026-10-19 | 1000K → 524K | $0.15 | $0.60 |
 
 ## mistral
 
@@ -94,19 +99,16 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 |---|---|---|---|---|---|
 | `moonshotai-cn/kimi-k3.1-pro` | pro | 2026-10-23 | 1049K → 1049K | $1.94 | $10.17 |
 | `moonshotai-cn/kimi-k3.1-pro-highspeed` | pro | 2026-10-23 | 1049K → 1049K | $3.89 | $20.33 |
-| `moonshotai/kimi-k3.1-pro` | pro | 2026-10-23 | 1049K → 1049K | $2.00 | $10.00 |
-| `moonshotai/kimi-k3.1-pro-highspeed` | pro | 2026-10-23 | 1049K → 1049K | $4.00 | $20.00 |
 | `moonshotai-cn/kimi-k3` | base | 2026-07-16 | 1049K → 1049K | $2.99 | $14.94 |
-| `moonshotai/kimi-k3` | base | 2026-07-16 | 1049K → 1049K | $3.00 | $15.00 |
 
 ## morph
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
+| `morph/morph-dsv41flash-1214` | base | 2026-12-14 | 1049K → 1049K | $0.12 | $0.80 |
 | `morph/morph-qwen4-35b-a3b` | base | 2026-12-04 | 1049K → 131K | $0.06 | $0.36 |
 | `morph/morph-ergo` | base | 2026-12-01 | 1049K → 131K | $1.00 | $3.00 |
 | `morph/morph-kimik31` | base | 2026-10-23 | 1049K → 1049K | $2.50 | $14.00 |
-| `morph/morph-dsv41flash-1017` | base | 2026-10-17 | 1049K → 1049K | $0.12 | $0.80 |
 | `morph/morph-dsv41flash` | base | 2026-09-10 | 1049K → 1049K | $0.12 | $0.80 |
 | `morph/morph-glm53flash` | base | 2026-08-26 | 1049K → 1049K | $0.18 | $0.60 |
 | `morph/morph-glm53-744b` | base | 2026-08-14 | 1049K → 1049K | $1.68 | $5.28 |
