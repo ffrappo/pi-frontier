@@ -1,8 +1,8 @@
 # Frontier Models
 
-Generated: 2026-12-15
+Generated: 2026-12-16
 Source: models.dev
-93 frontier models across 17 providers (scope: creators).
+92 frontier models across 17 providers (scope: creators).
 
 Costs are per 1M tokens. Context is the token limit (input → output).
 
@@ -77,12 +77,8 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 |---|---|---|---|---|---|
 | `minimax-cn/DeepSeek-Flash` | flash | 2026-12-14 | 1000K → 393K | $0.15 | $0.60 |
 | `minimax-cn/MiniMax-M4-Highspeed` | base | 2026-12-14 | 1000K → 262K | $1.50 | $5.99 |
-| `minimax/DeepSeek-Flash` | flash | 2026-12-14 | 1000K → 393K | $0.15 | $0.60 |
-| `minimax/MiniMax-M4-Highspeed` | base | 2026-12-14 | 1000K → 262K | $1.60 | $6.20 |
 | `minimax-cn/MiniMax-M4` | base | 2026-12-03 | 1000K → 262K | $0.75 | $3.00 |
-| `minimax/MiniMax-M4` | base | 2026-12-03 | 1000K → 262K | $0.80 | $3.10 |
 | `minimax-cn/MiniMax-M3.1-Flash` | flash | 2026-10-19 | 1000K → 524K | $0.15 | $0.60 |
-| `minimax/MiniMax-M3.1-Flash` | flash | 2026-10-19 | 1000K → 524K | $0.15 | $0.60 |
 
 ## mistral
 
@@ -99,7 +95,10 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 |---|---|---|---|---|---|
 | `moonshotai-cn/kimi-k3.1-pro` | pro | 2026-10-23 | 1049K → 1049K | $1.94 | $10.17 |
 | `moonshotai-cn/kimi-k3.1-pro-highspeed` | pro | 2026-10-23 | 1049K → 1049K | $3.89 | $20.33 |
+| `moonshotai/kimi-k3.1-pro` | pro | 2026-10-23 | 1049K → 1049K | $2.00 | $10.00 |
+| `moonshotai/kimi-k3.1-pro-highspeed` | pro | 2026-10-23 | 1049K → 1049K | $4.00 | $20.00 |
 | `moonshotai-cn/kimi-k3` | base | 2026-07-16 | 1049K → 1049K | $2.99 | $14.94 |
+| `moonshotai/kimi-k3` | base | 2026-07-16 | 1049K → 1049K | $3.00 | $15.00 |
 
 ## morph
 
