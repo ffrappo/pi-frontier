@@ -805,6 +805,37 @@
   {
     "provider": "google",
     "providerClass": "creator",
+    "family": "gemini-helium",
+    "model_key": "google/gemini-helium",
+    "version": "2026-12-18",
+    "tier": "base",
+    "release_date": "2026-12-18",
+    "last_updated": "2026-12-18",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536,
+    "input_cost": 0.0000015,
+    "output_cost": 0.0000075,
+    "reasoning": true,
+    "tool_call": true,
+    "attachment": true,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video",
+        "audio",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "open_weights": false,
+    "knowledge": null
+  },
+  {
+    "provider": "google",
+    "providerClass": "creator",
     "family": "gemini-hydrogen",
     "model_key": "google/gemini-4-hydrogen",
     "version": "4 / 2026-11-12",
@@ -1247,7 +1278,7 @@
     "release_date": "2026-12-17",
     "last_updated": "2026-12-17",
     "max_input_tokens": 1048576,
-    "max_output_tokens": 262144,
+    "max_output_tokens": 256000,
     "input_cost": 2.1e-7,
     "output_cost": 6e-7,
     "reasoning": true,
@@ -1276,7 +1307,7 @@
     "release_date": "2026-12-17",
     "last_updated": "2026-12-17",
     "max_input_tokens": 1048576,
-    "max_output_tokens": 262144,
+    "max_output_tokens": 256000,
     "input_cost": 1.05e-7,
     "output_cost": 3e-7,
     "reasoning": true,
@@ -1413,35 +1444,6 @@
   {
     "provider": "moonshotai",
     "providerClass": "creator",
-    "family": "kimi-k",
-    "model_key": "moonshotai/kimi-k3.1-pro",
-    "version": "3.1 / 2026-10-23",
-    "tier": "pro",
-    "release_date": "2026-10-23",
-    "last_updated": "2026-10-23",
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576,
-    "input_cost": 0.000002,
-    "output_cost": 0.00001,
-    "reasoning": true,
-    "tool_call": true,
-    "attachment": true,
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "open_weights": true,
-    "knowledge": null
-  },
-  {
-    "provider": "moonshotai",
-    "providerClass": "creator",
     "family": "kimi-k-highspeed",
     "model_key": "moonshotai-cn/kimi-k3.1-pro-highspeed",
     "version": "3.1 / 2026-10-23",
@@ -1471,35 +1473,6 @@
   {
     "provider": "moonshotai",
     "providerClass": "creator",
-    "family": "kimi-k-highspeed",
-    "model_key": "moonshotai/kimi-k3.1-pro-highspeed",
-    "version": "3.1 / 2026-10-23",
-    "tier": "pro",
-    "release_date": "2026-10-23",
-    "last_updated": "2026-10-23",
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576,
-    "input_cost": 0.000004,
-    "output_cost": 0.00002,
-    "reasoning": true,
-    "tool_call": true,
-    "attachment": true,
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "open_weights": true,
-    "knowledge": null
-  },
-  {
-    "provider": "moonshotai",
-    "providerClass": "creator",
     "family": "kimi-k3",
     "model_key": "moonshotai-cn/kimi-k3",
     "version": "2026-07-16",
@@ -1510,35 +1483,6 @@
     "max_output_tokens": 1048576,
     "input_cost": 0.0000029879,
     "output_cost": 0.0000149395,
-    "reasoning": true,
-    "tool_call": true,
-    "attachment": true,
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "open_weights": true,
-    "knowledge": null
-  },
-  {
-    "provider": "moonshotai",
-    "providerClass": "creator",
-    "family": "kimi-k3",
-    "model_key": "moonshotai/kimi-k3",
-    "version": "2026-07-16",
-    "tier": "base",
-    "release_date": "2026-07-16",
-    "last_updated": "2026-07-16",
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576,
-    "input_cost": 0.000003,
-    "output_cost": 0.000015,
     "reasoning": true,
     "tool_call": true,
     "attachment": true,
@@ -2326,17 +2270,17 @@
     "provider": "stepfun",
     "providerClass": "creator",
     "family": "stepaudio",
-    "model_key": "stepfun/stepaudio-2.5-chat",
-    "version": "2.5 / 2026-05-09",
+    "model_key": "stepfun/stepaudio-3-chat",
+    "version": "3 / 2026-12-18",
     "tier": "base",
-    "release_date": "2026-05-09",
-    "last_updated": "2026-05-09",
+    "release_date": "2026-12-18",
+    "last_updated": "2026-12-18",
     "max_input_tokens": null,
     "max_output_tokens": null,
-    "input_cost": 0.0000019463,
-    "output_cost": 0.000004790899999999999,
+    "input_cost": 4.022e-7,
+    "output_cost": 0.0000032772,
     "reasoning": false,
-    "tool_call": false,
+    "tool_call": true,
     "attachment": true,
     "modalities": {
       "input": [

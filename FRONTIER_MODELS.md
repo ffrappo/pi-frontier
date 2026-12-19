@@ -1,8 +1,8 @@
 # Frontier Models
 
-Generated: 2026-12-18
+Generated: 2026-12-19
 Source: models.dev
-99 frontier models across 17 providers (scope: creators).
+97 frontier models across 17 providers (scope: creators).
 
 Costs are per 1M tokens. Context is the token limit (input → output).
 
@@ -54,6 +54,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
+| `google/gemini-helium` | base | 2026-12-18 | 1049K → 66K | $1.50 | $7.50 |
 | `google/gemini-4-neon` | base | 2026-11-18 | 1049K → 66K | $3.00 | $15.00 |
 | `google/gemini-4-hydrogen` | base | 2026-11-12 | 1049K → 66K | $1.50 | $7.50 |
 | `google/gemini-4-carbon` | base | 2026-11-10 | 1049K → 33K | $4.00 | $20.00 |
@@ -87,8 +88,8 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
-| `mistral/mistral-5-flash` | flash | 2026-12-17 | 1049K → 262K | $0.21 | $0.60 |
-| `mistral/mistral-5-nano` | nano | 2026-12-17 | 1049K → 262K | $0.10 | $0.30 |
+| `mistral/mistral-5-flash` | flash | 2026-12-17 | 1049K → 256K | $0.21 | $0.60 |
+| `mistral/mistral-5-nano` | nano | 2026-12-17 | 1049K → 256K | $0.10 | $0.30 |
 | `mistral/zai-glm-5-4` | base | 2026-11-23 | 1049K → 128K | $1.40 | $4.40 |
 | `mistral/deepseek-v4-1-flash-1017` | flash | 2026-10-17 | 1049K → 128K | $0.30 | $1.20 |
 | `mistral/mistral-large-4` | base | 2026-10-05 | 1049K → 262K | $0.70 | $2.10 |
@@ -100,10 +101,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 |---|---|---|---|---|---|
 | `moonshotai-cn/kimi-k3.1-pro` | pro | 2026-10-23 | 1049K → 1049K | $1.94 | $10.17 |
 | `moonshotai-cn/kimi-k3.1-pro-highspeed` | pro | 2026-10-23 | 1049K → 1049K | $3.89 | $20.33 |
-| `moonshotai/kimi-k3.1-pro` | pro | 2026-10-23 | 1049K → 1049K | $2.00 | $10.00 |
-| `moonshotai/kimi-k3.1-pro-highspeed` | pro | 2026-10-23 | 1049K → 1049K | $4.00 | $20.00 |
 | `moonshotai-cn/kimi-k3` | base | 2026-07-16 | 1049K → 1049K | $2.99 | $14.94 |
-| `moonshotai/kimi-k3` | base | 2026-07-16 | 1049K → 1049K | $3.00 | $15.00 |
 
 ## morph
 
@@ -149,9 +147,9 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
+| `stepfun/stepaudio-3-chat` | base | 2026-12-18 | — → — | $0.40 | $3.28 |
 | `stepfun/step-5` | base | 2026-12-01 | 1000K → 66K | $1.05 | $3.00 |
 | `stepfun/step-3.7-flash` | flash | 2026-05-29 | 256K → 256K | $0.20 | $1.21 |
-| `stepfun/stepaudio-2.5-chat` | base | 2026-05-09 | — → — | $1.95 | $4.79 |
 | `stepfun/stepaudio-2.5-asr` | base | 2026-04-24 | — → — | — | — |
 
 ## upstage
