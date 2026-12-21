@@ -1,8 +1,8 @@
 # Frontier Models
 
-Generated: 2026-12-20
+Generated: 2026-12-21
 Source: models.dev
-96 frontier models across 17 providers (scope: creators).
+93 frontier models across 17 providers (scope: creators).
 
 Costs are per 1M tokens. Context is the token limit (input → output).
 
@@ -179,10 +179,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
-| `zai/glm-5.4` | base | 2026-11-23 | 1000K → 131K | $1.40 | $4.40 |
 | `zhipuai/glm-5.4` | base | 2026-11-23 | 1000K → 131K | $1.20 | $4.18 |
-| `zai/glm-5.3-flashx-legal` | base | 2026-11-02 | 1000K → 131K | $0.37 | $1.25 |
 | `zhipuai/glm-5.3-flashx-legal` | base | 2026-11-02 | 1000K → 131K | $0.30 | $1.05 |
-| `zai/glm-5.3-flashx` | base | 2026-09-18 | 1000K → 131K | $0.37 | $1.25 |
 | `zhipuai/glm-5.3-flashx` | base | 2026-09-18 | 1000K → 131K | $0.30 | $1.05 |
 | `zhipuai/glm-5.3-flash` | flash | 2026-08-26 | 1000K → 131K | $0.12 | $0.42 |
