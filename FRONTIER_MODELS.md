@@ -1,6 +1,6 @@
 # Frontier Models
 
-Generated: 2026-12-21
+Generated: 2026-12-22
 Source: models.dev
 93 frontier models across 17 providers (scope: creators).
 
@@ -30,17 +30,17 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
+| `anthropic/claude-opus-5-6` | opus | 2026-12-21 | 1000K → 128K | $4.00 | $20.00 |
+| `anthropic/claude-sonnet-5-6` | sonnet | 2026-12-21 | 1000K → 128K | $2.00 | $10.00 |
 | `anthropic/claude-fable-5-2` | base | 2026-11-09 | 1000K → 128K | $8.00 | $40.00 |
 | `anthropic/claude-haiku-5-5` | haiku | 2026-10-07 | 1000K → 128K | $0.10 | $0.50 |
-| `anthropic/claude-sonnet-5-5` | sonnet | 2026-09-28 | 1000K → 128K | $2.00 | $10.00 |
-| `anthropic/claude-opus-5-5` | opus | 2026-09-22 | 1000K → 128K | $4.00 | $20.00 |
 
 ## cohere
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
 | `cohere/north-small-translate-1.0` | lite | 2026-09-09 | 33K → 16K | $0.00 | $0.00 |
-| `cohere/north-mini-code-1.0` | mini | 2026-06-09 | 256K → 64K | $0.00 | $0.00 |
+| `cohere/north-mini-code-1-0` | mini | 2026-06-09 | 256K → 64K | $0.00 | $0.00 |
 | `cohere/command-a-plus-05-2026` | base | 2026-05-20 | 128K → 64K | $0.00 | $0.00 |
 
 ## deepseek
@@ -63,7 +63,6 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | `google/gemini-3.5-live-translate-preview` | base | 2026-06-09 | 16K → 16K | $3.50 | $21.00 |
 | `google/gemini-3-pro-image` | pro | 2026-05-28 | 66K → 33K | $2.00 | $12.00 |
 | `google/gemini-embedding-2` | base | 2026-04-22 | 8K → 1 | $0.20 | $0.00 |
-| `google/deep-research-max-preview-04-2026` | base | 2026-04-21 | 1049K → 66K | $2.00 | $12.00 |
 
 ## inception
 
@@ -77,8 +76,12 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 |---|---|---|---|---|---|
 | `minimax-cn/DeepSeek-Flash` | flash | 2026-12-14 | 1000K → 393K | $0.15 | $0.60 |
 | `minimax-cn/MiniMax-M4-Highspeed` | base | 2026-12-14 | 1000K → 262K | $1.50 | $5.99 |
+| `minimax/DeepSeek-Flash` | flash | 2026-12-14 | 1000K → 393K | $0.15 | $0.60 |
+| `minimax/MiniMax-M4-Highspeed` | base | 2026-12-14 | 1000K → 262K | $1.60 | $6.20 |
 | `minimax-cn/MiniMax-M4` | base | 2026-12-03 | 1000K → 262K | $0.75 | $3.00 |
+| `minimax/MiniMax-M4` | base | 2026-12-03 | 1000K → 262K | $0.80 | $3.10 |
 | `minimax-cn/MiniMax-M3.1-Flash` | flash | 2026-10-19 | 1000K → 524K | $0.15 | $0.60 |
+| `minimax/MiniMax-M3.1-Flash` | flash | 2026-10-19 | 1000K → 524K | $0.15 | $0.60 |
 
 ## mistral
 
@@ -97,10 +100,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 |---|---|---|---|---|---|
 | `moonshotai-cn/kimi-k3.1-pro` | pro | 2026-10-23 | 1049K → 1049K | $1.94 | $10.17 |
 | `moonshotai-cn/kimi-k3.1-pro-highspeed` | pro | 2026-10-23 | 1049K → 1049K | $3.89 | $20.33 |
-| `moonshotai/kimi-k3.1-pro` | pro | 2026-10-23 | 1049K → 1049K | $2.00 | $10.00 |
-| `moonshotai/kimi-k3.1-pro-highspeed` | pro | 2026-10-23 | 1049K → 1049K | $4.00 | $20.00 |
 | `moonshotai-cn/kimi-k3` | base | 2026-07-16 | 1049K → 1049K | $2.99 | $14.94 |
-| `moonshotai/kimi-k3` | base | 2026-07-16 | 1049K → 1049K | $3.00 | $15.00 |
 
 ## morph
 
