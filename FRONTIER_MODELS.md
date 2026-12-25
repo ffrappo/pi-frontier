@@ -1,8 +1,8 @@
 # Frontier Models
 
-Generated: 2026-12-24
+Generated: 2026-12-25
 Source: models.dev
-88 frontier models across 17 providers (scope: creators).
+95 frontier models across 17 providers (scope: creators).
 
 Costs are per 1M tokens. Context is the token limit (input → output).
 
@@ -57,7 +57,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | `google/gemini-helium` | base | 2026-12-18 | 1049K → 66K | $1.50 | $7.50 |
 | `google/gemini-4-neon` | base | 2026-11-18 | 1049K → 66K | $3.00 | $15.00 |
 | `google/gemini-4-hydrogen` | base | 2026-11-12 | 1049K → 66K | $1.50 | $7.50 |
-| `google/gemini-4-carbon` | base | 2026-11-10 | 1049K → 33K | $4.00 | $20.00 |
+| `google/gemini-4-carbon` | base | 2026-11-10 | 1049K → 66K | $4.00 | $20.00 |
 | `google/gemini-3.8-flash` | flash | 2026-09-02 | 1049K → 66K | $1.50 | $7.50 |
 | `google/gemini-3.1-flash-lite-image` | flash | 2026-06-30 | 66K → 4K | $0.25 | $1.50 |
 | `google/gemini-3.5-live-translate-preview` | base | 2026-06-09 | 16K → 16K | $3.50 | $21.00 |
@@ -75,8 +75,12 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 |---|---|---|---|---|---|
 | `minimax-cn/DeepSeek-Flash` | flash | 2026-12-14 | 1000K → 393K | $0.15 | $0.60 |
 | `minimax-cn/MiniMax-M4-Highspeed` | base | 2026-12-14 | 1000K → 262K | $1.50 | $5.99 |
+| `minimax/DeepSeek-Flash` | flash | 2026-12-14 | 1000K → 393K | $0.15 | $0.60 |
+| `minimax/MiniMax-M4-Highspeed` | base | 2026-12-14 | 1000K → 262K | $1.60 | $6.20 |
 | `minimax-cn/MiniMax-M4` | base | 2026-12-03 | 1000K → 262K | $0.75 | $3.00 |
+| `minimax/MiniMax-M4` | base | 2026-12-03 | 1000K → 262K | $0.80 | $3.10 |
 | `minimax-cn/MiniMax-M3.1-Flash` | flash | 2026-10-19 | 1000K → 524K | $0.15 | $0.60 |
+| `minimax/MiniMax-M3.1-Flash` | flash | 2026-10-19 | 1000K → 524K | $0.15 | $0.60 |
 
 ## mistral
 
@@ -104,6 +108,7 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | `morph/morph-dsv41flash-1214` | base | 2026-12-14 | 1049K → 1049K | $0.12 | $0.80 |
 | `morph/morph-qwen4-35b-a3b` | base | 2026-12-04 | 1049K → 131K | $0.06 | $0.36 |
 | `morph/morph-ergo` | base | 2026-12-01 | 1049K → 131K | $1.00 | $3.00 |
+| `morph/morph-glm54` | base | 2026-11-23 | 1049K → 1049K | $1.40 | $4.40 |
 | `morph/morph-kimik31` | base | 2026-10-23 | 1049K → 1049K | $2.50 | $14.00 |
 | `morph/morph-dsv41flash` | base | 2026-09-10 | 1049K → 1049K | $0.12 | $0.80 |
 | `morph/morph-glm53flash` | base | 2026-08-26 | 1049K → 1049K | $0.18 | $0.60 |
@@ -144,7 +149,6 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 | `stepfun/step-5` | base | 2026-12-01 | 1000K → 66K | $1.05 | $3.00 |
 | `stepfun/deepseek-v4.1-flash` | flash | 2026-09-10 | 1000K → 384K | $0.15 | $0.60 |
 | `stepfun/step-3.7-flash` | flash | 2026-05-29 | 256K → 256K | $0.20 | $1.21 |
-| `stepfun/stepaudio-2.5-asr` | base | 2026-04-24 | — → — | — | — |
 
 ## upstage
 
@@ -174,7 +178,10 @@ Costs are per 1M tokens. Context is the token limit (input → output).
 
 | Model | Tier | Released | Context (in→out) | $/1M in | $/1M out |
 |---|---|---|---|---|---|
+| `zai/glm-5.4` | base | 2026-11-23 | 1000K → 131K | $1.40 | $4.40 |
 | `zhipuai/glm-5.4` | base | 2026-11-23 | 1000K → 131K | $1.20 | $4.18 |
+| `zai/glm-5.3-flashx-legal` | base | 2026-11-02 | 1000K → 131K | $0.37 | $1.25 |
 | `zhipuai/glm-5.3-flashx-legal` | base | 2026-11-02 | 1000K → 131K | $0.30 | $1.05 |
+| `zai/glm-5.3-flashx` | base | 2026-09-18 | 1000K → 131K | $0.37 | $1.25 |
 | `zhipuai/glm-5.3-flashx` | base | 2026-09-18 | 1000K → 131K | $0.30 | $1.05 |
 | `zhipuai/glm-5.3-flash` | flash | 2026-08-26 | 1000K → 131K | $0.12 | $0.42 |
