@@ -281,6 +281,35 @@
   {
     "provider": "alibaba",
     "providerClass": "creator",
+    "family": "macaron-venti-ultra",
+    "model_key": "alibaba/macaron-v1.1-venti-ultra",
+    "version": "1.1 / 2026-09-22",
+    "tier": "base",
+    "release_date": "2026-09-22",
+    "last_updated": "2026-09-22",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "input_cost": 0.000004,
+    "output_cost": 0.00002,
+    "reasoning": true,
+    "tool_call": true,
+    "attachment": true,
+    "modalities": {
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "open_weights": true,
+    "knowledge": null
+  },
+  {
+    "provider": "alibaba",
+    "providerClass": "creator",
     "family": "qwen",
     "model_key": "alibaba/qwen3.8-max",
     "version": "3.8 / 2026-08-03",
@@ -574,7 +603,7 @@
     "provider": "cohere",
     "providerClass": "creator",
     "family": "north",
-    "model_key": "cohere/north-mini-code-1.0",
+    "model_key": "cohere/north-mini-code-1-0",
     "version": "1.0 / 2026-06-09",
     "tier": "mini",
     "release_date": "2026-06-09",
@@ -2553,36 +2582,6 @@
     "provider": "zai",
     "providerClass": "creator",
     "family": "glm",
-    "model_key": "zai/glm-5.4",
-    "version": "5.4 / 2026-11-23",
-    "tier": "base",
-    "release_date": "2026-11-23",
-    "last_updated": "2026-11-23",
-    "max_input_tokens": 1000000,
-    "max_output_tokens": 131072,
-    "input_cost": 0.0000014,
-    "output_cost": 0.0000044,
-    "reasoning": true,
-    "tool_call": true,
-    "attachment": true,
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "open_weights": true,
-    "knowledge": null
-  },
-  {
-    "provider": "zai",
-    "providerClass": "creator",
-    "family": "glm",
     "model_key": "zhipuai/glm-5.3-flash",
     "version": "5.3 / 2026-08-26",
     "tier": "flash",
@@ -2642,36 +2641,6 @@
   {
     "provider": "zai",
     "providerClass": "creator",
-    "family": "glm-flashx",
-    "model_key": "zai/glm-5.3-flashx",
-    "version": "5.3 / 2026-09-18",
-    "tier": "base",
-    "release_date": "2026-09-18",
-    "last_updated": "2026-09-18",
-    "max_input_tokens": 1000000,
-    "max_output_tokens": 131072,
-    "input_cost": 3.7e-7,
-    "output_cost": 0.00000125,
-    "reasoning": true,
-    "tool_call": true,
-    "attachment": true,
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "open_weights": true,
-    "knowledge": null
-  },
-  {
-    "provider": "zai",
-    "providerClass": "creator",
     "family": "glm-flashx-legal",
     "model_key": "zhipuai/glm-5.3-flashx-legal",
     "version": "5.3 / 2026-11-02",
@@ -2682,36 +2651,6 @@
     "max_output_tokens": 131072,
     "input_cost": 2.9943e-7,
     "output_cost": 0.00000104801,
-    "reasoning": true,
-    "tool_call": true,
-    "attachment": true,
-    "modalities": {
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "open_weights": false,
-    "knowledge": null
-  },
-  {
-    "provider": "zai",
-    "providerClass": "creator",
-    "family": "glm-flashx-legal",
-    "model_key": "zai/glm-5.3-flashx-legal",
-    "version": "5.3 / 2026-11-02",
-    "tier": "base",
-    "release_date": "2026-11-02",
-    "last_updated": "2026-11-02",
-    "max_input_tokens": 1000000,
-    "max_output_tokens": 131072,
-    "input_cost": 3.7e-7,
-    "output_cost": 0.00000125,
     "reasoning": true,
     "tool_call": true,
     "attachment": true,
